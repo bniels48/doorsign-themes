@@ -26,7 +26,7 @@ Theme pack for [netbook-onair-sign](https://github.com/bniels48/netbook-onair-si
 - **Tonal Dark** (`material-you-dark`): Tonal's dark mode, still taking its color from the weather. In the spirit of Material Design.
 - **Metro Player** (`metro-player`): Oversized lowercase type and flat color tiles on black, like a pocket music player from 2009. In the spirit of Zune and Metro.
 - **Ultra Minimal** (`minimal`): Black, white and nothing else. Just the temperature, the day ahead and the week.
-- **Minimal Max** (`minimal-max`): The same black, white and nothing else, with everything the sign knows: hours, sun, moon, northern lights and what to wear.
+- **Minimal Max** (`minimal-max`): The built-in layout with everything on it, in Ultra Minimal's black, white and thin type.
 - **One 9** (`one-9`): Bright, roomy cards with squarer corners on a soft gradient, going dark on clear nights. In the spirit of One UI 9.
 - **One 9 Dark** (`one-9-dark`): One 9 with the lights off, day and night: charcoal cards over deep blue. In the spirit of One UI 9 dark mode.
 - **Skeuo 6** (`skeuo-6`): Early-2010s phone realism: dark linen, glossy bars, a legal pad, stitched leather and grouped tables. In the spirit of iOS 6.
