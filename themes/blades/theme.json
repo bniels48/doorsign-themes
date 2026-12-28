@@ -2,8 +2,8 @@
   "id": "blades",
   "name": "Blades",
   "author": "bniels48",
-  "version": "1.1",
-  "description": "Curved console blades stacked at the edges around a silver panel with a green glow. In the spirit of the original Xbox 360 dashboard.",
+  "version": "2.0",
+  "description": "Glossy glass blades on a chrome panel. The open blade takes its color from the weather, and when a message goes up the On Air blade slides across to take its place. In the spirit of the original Xbox 360 dashboard.",
   "options": {
     "wallpaper": false,
     "icons": "glossy"

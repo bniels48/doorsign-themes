@@ -43,13 +43,29 @@
    "id": "blades",
    "name": "Blades",
    "author": "bniels48",
-   "version": "1.1",
-   "description": "Curved console blades stacked at the edges around a silver panel with a green glow. In the spirit of the original Xbox 360 dashboard.",
+   "version": "2.0",
+   "description": "Glossy glass blades on a chrome panel. The open blade takes its color from the weather, and when a message goes up the On Air blade slides across to take its place. In the spirit of the original Xbox 360 dashboard.",
    "options": {
     "wallpaper": false,
     "icons": "glossy"
    },
    "files": [
+    {
+     "name": "left-amber.svg",
+     "sha256": "f88e38d2f2ca4e7b4f0afa2edcc8c7bac2f80eec3f3058daeb8960e150ef0cbf"
+    },
+    {
+     "name": "left-blue.svg",
+     "sha256": "200cd3bd4d533dba82d3223c04ac9c71547bd1b650c8c06295c0698d8d4775be"
+    },
+    {
+     "name": "left-green.svg",
+     "sha256": "6df3bc5a706748ecaa10a7c813c449b2a7a382f8810a1de96f28f7acd7820b6a"
+    },
+    {
+     "name": "left-violet.svg",
+     "sha256": "637a6ac31c1f518b08131b2605bf4d350ceed804db13cea0596eb61b14fd0339"
+    },
     {
      "name": "open-sans-300.woff2",
      "sha256": "2682c1cb59929c4e3a157cb1ea055ae0fdfbfaec7d18fc295d8bbc53a3c7bdab"
@@ -67,16 +83,28 @@
      "sha256": "edee178e64a7374e3e2e4d4a35a21b4d598dffa038b5ae5ac19e793348f233c7"
     },
     {
+     "name": "panel.svg",
+     "sha256": "e68459a61ec9f9f3a26c7e7e65ef7ff88aedb12a2e8fc3e14611efc5766921a3"
+    },
+    {
      "name": "preview.png",
-     "sha256": "7b31da0f6c84004f8c270eb0068915a6a593bb795f8fb224fddfdc7ec478f80f"
+     "sha256": "2dcd9ddfcf9cb6299dfc420f4167a8ba5e73b576a93608cfec1bcbe428b923f6"
+    },
+    {
+     "name": "right.svg",
+     "sha256": "dea59ee30fa6e2725a5386d68c306c2c83e2483a960d783100253dae23caaa49"
     },
     {
      "name": "theme.css",
-     "sha256": "8dec2920f187d5ea9325c6cfe3a675da64cf4a7c042006752b31c01a9ab7776d"
+     "sha256": "99dfc8ec6d8987d61bb6418903219d2ed31bd47ceae75323b499967587b8e8b6"
     },
     {
      "name": "theme.json",
-     "sha256": "53ac78789862ace157ead2b815fe5498b0a72e82ceb79ef063c5deb75feb0f68"
+     "sha256": "3b3b22fdaf39d5ac64b704aa322dc945ca91126d3e7fc49a26acb4e586422201"
+    },
+    {
+     "name": "travel.svg",
+     "sha256": "8656ff95b7e935e9d9103aad6e5943d9be6aba2e2d2d973d766616d6df842d63"
     }
    ]
   },

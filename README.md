@@ -19,7 +19,7 @@ Theme pack for [netbook-onair-sign](https://github.com/bniels48/netbook-onair-si
 </tr></table>
 
 - **Aero Seven** (`aero-seven`): Frosted glass window frames, soft blue light rays and a see-through taskbar. In the spirit of Windows 7.
-- **Blades** (`blades`): Curved console blades stacked at the edges around a silver panel with a green glow. In the spirit of the original Xbox 360 dashboard.
+- **Blades** (`blades`): Glossy glass blades on a chrome panel. The open blade takes its color from the weather, and when a message goes up the On Air blade slides across to take its place. In the spirit of the original Xbox 360 dashboard.
 - **Rolling Hills** (`bliss-desktop`): Blue title bars, cream windows and a green button on the taskbar, over a hill on a sunny day. In the spirit of Windows XP.
 - **Glass 27** (`glass-27`): Floating panes of tinted glass with bright edges over a colorful sky. In the spirit of iOS 27.
 - **Tonal** (`material-you`): Soft tonal shapes that take their color from the weather, with bold rounded type. In the spirit of Material Design.
@@ -86,7 +86,7 @@ Variables: `--red`, `--red-dim` (pulsing border), `--idle`, `--pop` (chance of r
 - **Keep On Air obvious.** Someone glancing at the sign has to know not to walk in, so keep the frame red and its text big.
 - **No scripts and nothing from other servers.** The sign refuses `@import` and any `url()` that isn't a file in the theme's folder or a `data:` image.
 - **Limits:** 16 files, 1 MB each, 3 MB in total, 128 KB of CSS.
-- **Be kind to the hardware.** It's a single-core Atom drawing everything in software. Gradients and shadows are fine because they're only drawn when something changes. Avoid `backdrop-filter`, large blurs and CSS animations.
+- **Be kind to the hardware.** It's a single-core Atom drawing everything in software. Gradients and shadows are fine because they're only drawn when something changes. Avoid `backdrop-filter`, large blurs and anything that keeps animating. A short one-time move when a message goes up is fine (see Blades).
 - The screen is 600x1024. Test with a long place name, "Thunderstorm with hail", a temperature like -28 and a three-line summary.
 
 ## License

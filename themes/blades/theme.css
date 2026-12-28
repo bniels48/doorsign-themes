@@ -4,26 +4,38 @@
 @font-face { font-family: "T-open-sans"; font-weight: 600; src: url("open-sans-600.woff2") format("woff2"); }
 @font-face { font-family: "T-open-sans"; font-weight: 700; src: url("open-sans-700.woff2") format("woff2"); }
 body { font-family: "T-open-sans", sans-serif; }
-:root { --red: #d42a12; --red-dim: #741203; --idle: #7c8a86; }
-#wx, #wx[class] { --b1: #8cc63f; --b2: #5a9e1b; padding: 1.4vh 13vw 1.4vh; gap: .8vh; color: #20282a; overflow: hidden; --aur-r: #b32410; --aur-y: #8a5f00; --aur-g: #2d7a0c; --pop: #2b6fa8; --up: #2d7a0c; --down: #a85000; --ic-ink: #56666a; --ic-gust: #3b86b8; --ic-snow: #5f9fd8; --ic-hot: #d4461a;
-  background: radial-gradient(ellipse 60% 26% at 50% 21%, rgba(160,215,80,.55), transparent), radial-gradient(ellipse 130% 60% at 50% 0, #fff, transparent), linear-gradient(#eef2f1, #c4cecc 60%, #aab6b4); }
-#wx.t-cloud, #wx.t-rain, #wx.t-sleet, #wx.t-snow, #wx.t-fog { --b1: #58a9d8; --b2: #2c78ad; background: radial-gradient(ellipse 60% 26% at 50% 21%, rgba(110,190,235,.55), transparent), radial-gradient(ellipse 130% 60% at 50% 0, #fff, transparent), linear-gradient(#eef2f4, #c4cdd4 60%, #a9b4bd); }
-#wx.t-dawn, #wx.t-dusk { --b1: #f5a13a; --b2: #cf6a10; background: radial-gradient(ellipse 60% 26% at 50% 21%, rgba(255,180,80,.55), transparent), radial-gradient(ellipse 130% 60% at 50% 0, #fff, transparent), linear-gradient(#f4f1ec, #d0c9c0 60%, #b6ada2); }
-#wx.t-clear-night, #wx.t-storm { --b1: #8f86c9; --b2: #564b99; background: radial-gradient(ellipse 60% 26% at 50% 21%, rgba(150,140,225,.55), transparent), radial-gradient(ellipse 130% 60% at 50% 0, #fff, transparent), linear-gradient(#eeeef4, #c5c4d3 60%, #aba9bf); }
-#wx::before, #wx::after { position: absolute !important; z-index: 0; top: -4vh; bottom: -4vh; width: 11vw; color: rgba(255,255,255,.95); font-size: 2.6vh; font-weight: 600; text-align: center; line-height: 5.4vw; letter-spacing: .02em; text-shadow: 0 1px 2px rgba(0,0,0,.45); }
-#wx::before { content: "outside \a  weather"; white-space: pre; left: 0; writing-mode: vertical-rl; transform: rotate(180deg); border-radius: 46% 0 0 46% / 50% 0 0 50%; background: linear-gradient(270deg, #e98a23, #c9660b 46%, #fff 47%, #fff 49%, var(--b1) 50%, var(--b2) 96%, #fff); box-shadow: 0 0 12px rgba(0,0,0,.45); }
-#wx::after { content: "on air \a  settings"; white-space: pre; right: 0; writing-mode: vertical-rl; border-radius: 46% 0 0 46% / 50% 0 0 50%; background: linear-gradient(270deg, #5b6f95, #3a4c72 46%, #fff 47%, #fff 49%, #d9583c 50%, #ab2f17 96%, #fff); box-shadow: 0 0 12px rgba(0,0,0,.45); }
-#wx { --ic-edge: #7d959b; }
-#wxTop { text-shadow: none; flex-direction: column; align-items: stretch; gap: 0; padding: 0; line-height: 1.15; } #wxPlace { line-height: 1.36; margin: -.3vh 0 -.5vh; font-weight: 300; font-size: 4vh; letter-spacing: -.02em; } #wxTime { color: #56666a; font-size: 2vh; }
-#wxHead, #wxSum, .skycard, #wxHours, #wxDays { background: linear-gradient(rgba(255,255,255,.95), rgba(255,255,255,.55)); border: 1px solid #fff; border-radius: 1.4vh; box-shadow: 0 1px 4px rgba(30,50,50,.4); }
-#wxHead { padding: .5vh 2.6vw .7vh; gap: .2vh; } #wxCond { color: #fff; font-weight: 600; font-size: 2.8vh; background: linear-gradient(var(--b1), var(--b2)); margin: -.5vh -2.6vw .3vh; border-radius: 1.3vh 1.3vh 0 0; text-shadow: 0 1px 2px rgba(0,0,0,.35); padding: .2vh 0; }
-#wxHero { gap: 1vw; } #wxIcon { width: 8vh; height: 8vh; } #wxTemp { font-weight: 300; font-size: 8.4vh; } #wxTemp .u { display: none; } #wxFeels { border-left-color: #b5c2c0; padding-left: 2vw; font-size: 2.5vh; } #wxHL { font-size: 3.1vh; gap: 6vw; } #wxHL b { font-weight: 600; font-size: 1.9vh; }
-#wxSum { padding: .7vh 2.6vw .9vh; } #wxSumText { font-size: 2.5vh; font-weight: 600; }
-.gear { background: linear-gradient(#7c8a8c, #4d5a5c); color: #fff; border-radius: 3vh; padding: .2vh 2vw .2vh 1.4vw; } .gear span { text-transform: none; letter-spacing: 0; font-size: 1.6vh; font-weight: 600; } .gear svg { width: 2.8vh; height: 2.8vh; } #wxGear { gap: .5vh 1vw; }
-#wxSky { gap: .8vh 1.6vw; } .skycard { padding: .5vh 1.8vw; gap: 1.6vw; } .skycard svg { width: 4.2vh; height: 4.2vh; } .skycard.suncard { padding: .5vh 2vw; } .skycard .sk { text-transform: none; letter-spacing: 0; font-weight: 600; opacity: .75; font-size: 1.6vh; } .suncard .sk { font-size: 1.5vh; } .suncard .sv { font-size: 2vh; } .skycard .sv { font-weight: 700; } .skycard .ss { font-size: 1.5vh; } #wxAur .sv { font-size: 3vh; }
-#wxHours, #wxDays { padding: .5vh .2vw; } .hr .hn { font-size: 1.5vh; text-transform: none; letter-spacing: 0; } .hr .ht, .day .dh { font-weight: 700; } .hr .ht { font-size: 2vh; } .day .dh { font-size: 2.1vh; } .day .dl { font-size: 1.9vh; } .day .dn { font-weight: 700; font-size: 1.9vh; }
- #stage { background: radial-gradient(ellipse 90% 60% at 50% 40%, #fff, #c4cecc); } #idle { color: #3e7a10; } #bigmsg { color: #b32410; font-weight: 700; text-transform: none; letter-spacing: -.02em; }
+:root { --red: #d42a12; --red-dim: #741203; --idle: #7c8a86; --chrome: linear-gradient(#fff, #eef3f4 38%, #d3dcde 50%, #e3eaeb 52%, #fbfdfd); }
+#wx, #wx[class] { --b1: #c5ea62; --b2: #6fae14; --b3: #3f7a00; --glow: rgba(170,226,70,.8); --left: url("left-green.svg"); padding: 1.3vh 15.9vw 1.3vh 10.6vw; gap: .8vh; color: #20282a; overflow: hidden;
+  --aur-r: #b32410; --aur-y: #8a5f00; --aur-g: #2d7a0c; --pop: #1f659e; --up: #2d7a0c; --down: #a85000; --ic-ink: #56666a; --ic-gust: #3b86b8; --ic-snow: #5f9fd8; --ic-hot: #d4461a; --ic-edge: #7d959b;
+  background: url("panel.svg") 0 0 / 100% 100%, radial-gradient(ellipse 62% 27% at 55% 21%, var(--glow), transparent), radial-gradient(ellipse 80% 22% at 60% 103%, var(--glow), transparent), linear-gradient(#f3f6f6, #cfd8da 30%, #aebabd 62%, #dfe6e7 63%, #b3bfc2); }
+#wx.t-cloud, #wx.t-rain, #wx.t-sleet, #wx.t-snow, #wx.t-fog { --b1: #9bdcff; --b2: #2c8ccb; --b3: #0c5288; --glow: rgba(90,190,245,.75); --left: url("left-blue.svg"); }
+#wx.t-dawn, #wx.t-dusk { --b1: #ffd978; --b2: #ea9516; --b3: #a05400; --glow: rgba(255,186,70,.8); --left: url("left-amber.svg"); }
+#wx.t-clear-night, #wx.t-storm { --b1: #c9bfff; --b2: #7060c4; --b3: #392b86; --glow: rgba(150,132,240,.75); --left: url("left-violet.svg"); }
+/* the blades: two that stay put, two that travel. #wxBg is the wallpaper canvas, which this theme doesn't use, so it carries them */
+#wx::before, #wx::after { content: ""; position: absolute !important; z-index: 0; top: 0; bottom: 0; }
+#wx::before { left: 0; width: 12vw; background: var(--left) 0 0 / 100% 100%; }
+#wx::after { right: 0; width: 6.67vw; background: url("right.svg") 0 0 / 100% 100%; }
+#wx #wxBg { left: auto; right: 1vw; width: 14.33vw; height: 100% !important; background: url("travel.svg") 0 0 / 100% 100%; transition: transform .6s cubic-bezier(.3,.9,.3,1); }
+body.live #wx #wxBg { transform: translateX(-78vw); }
+body.live #wx { padding-left: 20vw; padding-right: 6.4vw; --glow: rgba(255,96,60,.7); --b1: #ffb19e; --b2: #dc3a20; --b3: #8a0e02; }
+@keyframes blade-in { from { transform: translateX(14vw); opacity: .2; } }
+body.live #wx > *:not(#wxBg) { animation: blade-in .5s cubic-bezier(.3,.9,.3,1); }
+#wxTop { text-shadow: 0 1px 0 #fff; flex-direction: column; align-items: stretch; gap: 0; padding: 0; line-height: 1.15; } #wxPlace { line-height: 1.36; margin: -.3vh 0 -.5vh; font-weight: 300; font-size: 4vh; letter-spacing: -.02em; } #wxTime { color: #4a5a5e; font-size: 2vh; }
+/* chrome-framed glass */
+#wxHead, #wxSum, .skycard, #wxHours, #wxDays { border-radius: 1.5vh; border: .28vh solid; border-color: #fff #c3ced1 #8d9b9f #e6ecee; background: linear-gradient(rgba(255,255,255,.96), rgba(255,255,255,.62) 47%, rgba(205,217,220,.55) 48%, rgba(255,255,255,.8)); box-shadow: 0 0 0 1px #6f7e82, 0 .4vh .9vh rgba(20,40,44,.45), inset 0 0 .8vh rgba(255,255,255,.9); }
+#wxHead { padding: .5vh 2.4vw .6vh; gap: .2vh; }
+#wxCond { color: #fff; font-weight: 700; font-size: 2.9vh; background: linear-gradient(rgba(255,255,255,.72), rgba(255,255,255,.16) 49%, rgba(0,0,0,.10) 50%, rgba(255,255,255,.12)), linear-gradient(var(--b1), var(--b2) 45%, var(--b3)); margin: -.5vh -2.4vw .3vh; border-bottom: .25vh solid #fff; border-radius: 1.2vh 1.2vh 0 0; text-shadow: 0 1px 3px rgba(0,0,0,.65); padding: .2vh 1vw; }
+#wxHero { gap: 1vw; } #wxIcon { width: 7.8vh; height: 7.8vh; filter: drop-shadow(0 .3vh .3vh rgba(20,40,44,.35)); } #wxTemp { font-weight: 300; font-size: 8.4vh; text-shadow: 0 2px 0 #fff; } #wxTemp .u { display: none; } #wxFeels { border-left-color: #a9b7ba; padding-left: 1.8vw; font-size: 2.5vh; } #wxFeels .sm { margin-left: .5em; } #wxHL { font-size: 3.1vh; gap: 6vw; } #wxHL b { font-weight: 600; font-size: 1.9vh; }
+#wxSum { padding: .6vh 2.4vw .8vh; } #wxSumText { font-size: 2.5vh; font-weight: 600; }
+.gear { background: linear-gradient(rgba(255,255,255,.6), rgba(255,255,255,.1) 49%, rgba(0,0,0,.18) 50%, rgba(255,255,255,.12)), #5c6b70; border: 1px solid #fff; box-shadow: 0 0 0 1px #55646a, 0 2px 3px rgba(0,0,0,.35); color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.7); border-radius: 3vh; padding: .1vh 1.8vw .1vh 1.2vw; } .gear span { text-transform: none; letter-spacing: 0; font-size: 1.6vh; font-weight: 700; } .gear svg { width: 2.8vh; height: 2.8vh; } #wxGear { gap: .5vh 1vw; }
+#wxSky { gap: .8vh 1.4vw; } .skycard { padding: .4vh 1.6vw; gap: 1.5vw; } .skycard svg { width: 4.2vh; height: 4.2vh; } .skycard .sk { text-transform: none; letter-spacing: 0; font-weight: 600; opacity: .8; font-size: 1.6vh; } .skycard .sv { font-weight: 700; } .skycard .ss { font-size: 1.5vh; } #wxAur .sv { font-size: 3vh; }
+/* one strip of smoked glass */
+.skycard.suncard { padding: .4vh 2vw; color: #fff; text-shadow: 0 1px 2px #000; background: linear-gradient(#8c9a9f, #4d5b60 48%, #212b2f 49%, #3d4a4f); box-shadow: 0 0 0 1px #3c484c, 0 .4vh .9vh rgba(20,40,44,.45), inset 0 .15vh 0 rgba(255,255,255,.7); } .suncard .sk { font-size: 1.5vh; } .suncard .sv { font-size: 2vh; }
+#wxHours, #wxDays { padding: .4vh .2vw; } .hr .hn { font-size: 1.5vh; text-transform: none; letter-spacing: 0; } .hr .ht, .day .dh { font-weight: 700; } .hr .ht { font-size: 2vh; } .day .dh { font-size: 2.1vh; } .day .dl { font-size: 1.9vh; } .day .dn { font-weight: 700; font-size: 1.9vh; }
+.hr:first-child, .day:first-child { border-radius: 1vh; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.85); --pop: #fff; --ic-edge: rgba(0,0,0,.25); background: linear-gradient(rgba(255,255,255,.42), rgba(255,255,255,.08) 48%, rgba(0,0,0,.08) 49%, rgba(255,255,255,.14)), linear-gradient(var(--b2), var(--b2) 50%, var(--b3)); box-shadow: inset 0 0 0 1px rgba(255,255,255,.75), 0 1px 3px rgba(0,0,0,.4); }
+.hr:first-child .hn, .day:first-child .dl, .day:first-child .dn i { opacity: 1; }
+#stage { background: radial-gradient(ellipse 90% 60% at 50% 40%, #fff, #c4cecc); } #idle { color: #3e7a10; } #bigmsg { color: #b32410; font-weight: 700; text-transform: none; letter-spacing: -.02em; }
 
-/* the red frame around the weather */
-.strip { font-weight: 700; letter-spacing: .01em; text-shadow: 0 2px 3px rgba(0,0,0,.4); background: linear-gradient(rgba(255,255,255,.34), transparent 60%); }
-body.live #wx { border-radius: 1.6vh; box-shadow: 0 0 0 .25vh #fff, 0 0 1.6vh .4vh rgba(60,0,0,.6); }
+/* the red frame around the weather: red glass with a chrome rim */
+.strip { font-weight: 700; letter-spacing: .01em; text-shadow: 0 2px 3px rgba(0,0,0,.5); background: linear-gradient(rgba(255,255,255,.55), rgba(255,255,255,.14) 49%, transparent 50%, rgba(255,255,255,.16)); }
+body.live #wx { border-radius: 1.6vh; box-shadow: 0 0 0 .3vh #fff, 0 0 0 .5vh #7d1a0c, 0 0 1.6vh .6vh rgba(60,0,0,.6); }
