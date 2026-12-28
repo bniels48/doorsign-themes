@@ -43,8 +43,8 @@
    "id": "blades",
    "name": "Blades",
    "author": "bniels48",
-   "version": "2.1",
-   "description": "Glossy glass blades on a chrome panel. The open blade follows the day (blue morning, green midday, yellow evening, orange night), and the red On Air blade slides across when a message goes up. In the spirit of the original Xbox 360 dashboard.",
+   "version": "2.2",
+   "description": "Glossy glass blades on a chrome panel. The open blade follows the day (blue morning, green midday, yellow evening, orange night, purple late night), and the red On Air blade slides across when a message goes up. In the spirit of the original Xbox 360 dashboard.",
    "options": {
     "wallpaper": false,
     "icons": "glossy"
@@ -52,23 +52,27 @@
    "files": [
     {
      "name": "b1-morning.svg",
-     "sha256": "401aa3fbd98a11ff7ea209b1571136f243fc5b5541661de624009406cc618e41"
+     "sha256": "01c30ba64b0dcb074853fb5d5b6b6599f845468e5bd570b3e9642911f75577cb"
     },
     {
      "name": "b2-midday.svg",
-     "sha256": "4d4155034c6c91d5deb57d2f7eb2f4360f380076656fda82bb4c38d2918dc4c6"
+     "sha256": "c1af72f3e499333b87ced89fbca5a8a1f4a43c43e6e281f0b178942f6d0f7efa"
     },
     {
      "name": "b3-evening.svg",
-     "sha256": "653c11b1971db1318b01b84c458d3ac4da3a0c67fe09ec0d97042359ca6cf398"
+     "sha256": "620b3f1f02875d4ee35e874c3671f0b5dd387a0e4fcb2ee83fe0933100f07240"
     },
     {
      "name": "b4-night.svg",
-     "sha256": "7d5f4c7e183e627568546fa296434f6ad892cd26ed82d50fec12bcbfa409f1c0"
+     "sha256": "68640a270355e981a668273f6cc803ebac44c3bcd828df0ec26fa35d1458018e"
     },
     {
-     "name": "b5-onair.svg",
-     "sha256": "4491ce5f891cdb3b712cf6df18387f6cf7b0392eca2ebc325904b935affdaddf"
+     "name": "b5-late.svg",
+     "sha256": "2eb58a432ad151a58b5050648d564a0f71aee6667a57dfd17d130079a9b8b3d8"
+    },
+    {
+     "name": "b6-onair.svg",
+     "sha256": "d02d03ed4fa93d03df59aea2f4a609268bc19b7fbfeeecd58648c48d9ff21e89"
     },
     {
      "name": "open-sans-300.woff2",
@@ -92,15 +96,15 @@
     },
     {
      "name": "preview.png",
-     "sha256": "00d98d9502f07e6b57f08ab7dff55d6fa202c0e66568bebb0943e8060eb695ec"
+     "sha256": "ba0a588eb6c034dbe73c022d13b05b97825a047a7b0cd9dfefa45be3b610c0b0"
     },
     {
      "name": "theme.css",
-     "sha256": "8b89b1e3e08e1b306cbac1a8b847d18c450f044915e2136153172879e238dbad"
+     "sha256": "94d89ce84dc215ea9924d695817aa8b052a90eb4b106a36293779c8ec6191a7d"
     },
     {
      "name": "theme.json",
-     "sha256": "7217a0ec5ff5988023b1355699ef1ebefdcb5e05a2a65d96dda53e95eff5f24c"
+     "sha256": "5d327d6b3bace3f4974e8980269135d0261773184a37e9e6c0446012f81fa8f0"
     }
    ]
   },

@@ -2,8 +2,8 @@
   "id": "blades",
   "name": "Blades",
   "author": "bniels48",
-  "version": "2.1",
-  "description": "Glossy glass blades on a chrome panel. The open blade follows the day (blue morning, green midday, yellow evening, orange night), and the red On Air blade slides across when a message goes up. In the spirit of the original Xbox 360 dashboard.",
+  "version": "2.2",
+  "description": "Glossy glass blades on a chrome panel. The open blade follows the day (blue morning, green midday, yellow evening, orange night, purple late night), and the red On Air blade slides across when a message goes up. In the spirit of the original Xbox 360 dashboard.",
   "options": {
     "wallpaper": false,
     "icons": "glossy"
