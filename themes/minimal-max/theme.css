@@ -1,0 +1,38 @@
+/* Minimal Max, a theme for netbook-onair-sign */
+@font-face { font-family: "T-inter"; font-weight: 200; src: url("inter-200.woff2") format("woff2"); }
+@font-face { font-family: "T-inter"; font-weight: 300; src: url("inter-300.woff2") format("woff2"); }
+@font-face { font-family: "T-inter"; font-weight: 400; src: url("inter-400.woff2") format("woff2"); }
+body { font-family: "T-inter", system-ui, sans-serif; }
+:root { --red: #e0112b; --idle: #000; --pop: #fff; --up: #fff; --down: #fff; --ic-knock: #000; --hair: 1px solid rgba(255,255,255,.22); }
+#wx, #wx[class] { background: #000; padding: 2.4vh 7vw 2vh; gap: .8vh; --aur-r: #fff; --aur-y: #fff; --aur-g: #fff; }
+#wxTop { font-size: 2vh; font-weight: 400; text-shadow: none; padding: 0; opacity: .6; }
+#wxPlace { font-size: 2vh; font-weight: 400; letter-spacing: 0; }
+#wxHead, #wxSum, #wxHours, #wxDays, .skycard { background: none; border-radius: 0; padding: 0; flex-shrink: 0; }
+#wxHead { gap: .5vh; }
+#wxHero { flex-wrap: wrap; gap: 0; justify-content: space-between; }
+#wxHero.long #wxTemp, #wxHero.long #wxIcon { zoom: 1; }
+#wxTemp { font-size: 14.5vh; font-weight: 200; letter-spacing: -.06em; line-height: .95; margin-left: -.05em; }
+#wxTemp .u { display: none; }
+#wxIcon { order: 1; width: 10vh; height: 10vh; }
+#wxFeels { order: 2; flex: 1 1 100%; display: flex; justify-content: space-between; border: 0; padding: 1vh 0 .4vh; font-size: 2.5vh; }
+#wxFeels b { font-weight: 400; } #wxFeels .sm { opacity: .55; font-size: .62em; margin-left: .5em; }
+#wxCond { order: 1; text-align: left; font-weight: 300; font-size: 3.4vh; line-height: 1.2; }
+#wxHL { order: 2; justify-content: flex-start; gap: 6vw; font-size: 2.4vh; font-weight: 400; }
+#wxHL b, #wxHL i { font-size: 2.2vh; font-weight: 400; letter-spacing: 0; text-transform: lowercase; opacity: .5; }
+#wxSum { text-align: left; border-top: var(--hair); padding-top: 1vh; }
+#wxSumText { font-weight: 300; font-size: 2.6vh; line-height: 1.25; }
+#wxGear { justify-content: flex-start; gap: 0; margin-top: .3vh; }
+.gear { background: none; padding: 0; border-radius: 0; } .gear svg { display: none; }
+.gear span { text-transform: lowercase; font-size: 2vh; font-weight: 400; letter-spacing: 0; opacity: .6; }
+.gear + .gear span::before { content: "\b7"; margin: 0 1.6vw; }
+#wxSky { border-top: var(--hair); padding-top: 1vh; gap: 1.1vh 4vw; flex-shrink: 0; }
+.skycard.suncard { padding: 0; } .skycard { gap: 2.6vw; align-items: flex-start; } .skycard svg { width: 4.6vh; height: 4.6vh; margin-top: .4vh; }
+.skycard .sk { text-transform: lowercase; letter-spacing: 0; font-weight: 400; font-size: 1.7vh; opacity: .5; } .suncard .sk { font-size: 1.7vh; }
+.skycard .sv, .suncard .sv { font-weight: 400; font-size: 2.2vh; } .skycard .ss { font-size: 1.6vh; opacity: .6; } .skycard .ss b { font-weight: 400; }
+#wxAur { justify-content: flex-start; } #wxAur .sv { font-size: 2.2vh; line-height: 1.15; }
+#wxHours, #wxDays { border-top: var(--hair); padding-top: 1vh; }
+.hr .hn { font-weight: 400; text-transform: lowercase; letter-spacing: 0; opacity: .5; } .hr .ht { font-weight: 400; } .hr .hp, .day .dp { opacity: .6; }
+.day .dn { font-weight: 400; } .day .dn i { font-weight: 400; opacity: .5; } .day .dh { font-weight: 400; } .day .dl { opacity: .5; }
+#frame { border-width: 14px; }
+#footer { background: #000; font-weight: 300; letter-spacing: .02em; text-transform: none; }
+#bigmsg { font-weight: 300; letter-spacing: -.02em; text-transform: none; }

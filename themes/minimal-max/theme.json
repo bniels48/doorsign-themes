@@ -1,0 +1,11 @@
+{
+  "id": "minimal-max",
+  "name": "Minimal Max",
+  "author": "bniels48",
+  "version": "1.0",
+  "description": "The same black, white and nothing else, with everything the sign knows: hours, sun, moon, northern lights and what to wear.",
+  "options": {
+    "wallpaper": false,
+    "icons": "line"
+  }
+}

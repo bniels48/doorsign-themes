@@ -262,6 +262,43 @@
    ]
   },
   {
+   "id": "minimal-max",
+   "name": "Minimal Max",
+   "author": "bniels48",
+   "version": "1.0",
+   "description": "The same black, white and nothing else, with everything the sign knows: hours, sun, moon, northern lights and what to wear.",
+   "options": {
+    "wallpaper": false,
+    "icons": "line"
+   },
+   "files": [
+    {
+     "name": "inter-200.woff2",
+     "sha256": "020333bb8e6a2d58cb0ee5f5c2857cba7dc23c7721da14574e52c01d1815852e"
+    },
+    {
+     "name": "inter-300.woff2",
+     "sha256": "d106c871c4e4c44aa63b6ee4aae97df21f5efb60f44baab74da0b1c721000eb6"
+    },
+    {
+     "name": "inter-400.woff2",
+     "sha256": "08cda4409b33df8ec06d085f3fba5631df7721043a255907dfbd26de967c59e2"
+    },
+    {
+     "name": "preview.png",
+     "sha256": "49301cd665f6cd1434fecb3f9dd6eff915aadd094ec80761f9e553b808525e54"
+    },
+    {
+     "name": "theme.css",
+     "sha256": "42f093551f0a8d2eb7b355ac5e72cb7292073609484c7352f07f03a5d73d8d76"
+    },
+    {
+     "name": "theme.json",
+     "sha256": "131b5c6690d7914b105487c2f506c2c207564b565c453c3712362f15ce8152a4"
+    }
+   ]
+  },
+  {
    "id": "one-9",
    "name": "One 9",
    "author": "bniels48",
