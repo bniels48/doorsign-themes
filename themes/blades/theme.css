@@ -22,5 +22,8 @@ body { font-family: "T-open-sans", sans-serif; }
 .gear { background: linear-gradient(#7c8a8c, #4d5a5c); color: #fff; border-radius: 3vh; padding: .2vh 2vw .2vh 1.4vw; } .gear span { text-transform: none; letter-spacing: 0; font-size: 1.6vh; font-weight: 600; } .gear svg { width: 2.8vh; height: 2.8vh; } #wxGear { gap: .5vh 1vw; }
 #wxSky { gap: .8vh 1.6vw; } .skycard { padding: .5vh 1.8vw; gap: 1.6vw; } .skycard svg { width: 4.2vh; height: 4.2vh; } .skycard.suncard { padding: .5vh 2vw; } .skycard .sk { text-transform: none; letter-spacing: 0; font-weight: 600; opacity: .75; font-size: 1.6vh; } .suncard .sk { font-size: 1.5vh; } .suncard .sv { font-size: 2vh; } .skycard .sv { font-weight: 700; } .skycard .ss { font-size: 1.5vh; } #wxAur .sv { font-size: 3vh; }
 #wxHours, #wxDays { padding: .5vh .2vw; } .hr .hn { font-size: 1.5vh; text-transform: none; letter-spacing: 0; } .hr .ht, .day .dh { font-weight: 700; } .hr .ht { font-size: 2vh; } .day .dh { font-size: 2.1vh; } .day .dl { font-size: 1.9vh; } .day .dn { font-weight: 700; font-size: 1.9vh; }
-#frame { background: #d9e0de; border-width: 34px; } #stage { background: radial-gradient(ellipse 90% 60% at 50% 40%, #fff, #c4cecc); } #idle { color: #3e7a10; } #bigmsg { color: #b32410; font-weight: 700; text-transform: none; letter-spacing: -.02em; }
-body.live #footer { background: linear-gradient(#f0694f, #d42a12 55%, #a81c07); font-weight: 700; letter-spacing: .04em; text-shadow: 0 2px 3px rgba(0,0,0,.4); } body.live #footer { border-radius: 50% 50% 0 0 / 26px 26px 0 0; }
+ #stage { background: radial-gradient(ellipse 90% 60% at 50% 40%, #fff, #c4cecc); } #idle { color: #3e7a10; } #bigmsg { color: #b32410; font-weight: 700; text-transform: none; letter-spacing: -.02em; }
+
+/* the red frame around the weather */
+.strip { font-weight: 700; letter-spacing: .01em; text-shadow: 0 2px 3px rgba(0,0,0,.4); background: linear-gradient(rgba(255,255,255,.34), transparent 60%); }
+body.live #wx { border-radius: 1.6vh; box-shadow: 0 0 0 .25vh #fff, 0 0 1.6vh .4vh rgba(60,0,0,.6); }

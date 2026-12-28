@@ -23,5 +23,9 @@ body { font-family: "T-roboto", sans-serif; }
 .skycard .sk { text-transform: none; letter-spacing: 0; font-weight: 500; opacity: 1; color: var(--soft); font-size: 1.8vh; } .suncard .sk { font-size: 1.7vh; } .skycard .sv { font-weight: 700; } .skycard .ss { opacity: 1; }
 #wxHours, #wxDays { background: var(--s); border-radius: 3vh; padding: 1vh 1vw; } .hr .hn { text-transform: none; letter-spacing: 0; font-weight: 500; opacity: 1; color: var(--soft); } .day .dn { font-weight: 700; } .day .dl { opacity: .8; }
 .hr:first-child { background: var(--pc); border-radius: 2.4vh; }
-#frame { background: #fff8f7; border-width: 34px; } #stage { background: #fff8f7; } #idle { color: #2b5ea7; } #bigmsg { color: #ba1a1a; font-weight: 700; text-transform: none; letter-spacing: -.03em; }
-#footer { font-weight: 700; text-transform: none; letter-spacing: 0; } body.live #footer { border-radius: 40px 40px 0 0; }
+ #stage { background: #fff8f7; } #idle { color: #2b5ea7; } #bigmsg { color: #ba1a1a; font-weight: 700; text-transform: none; letter-spacing: -.03em; }
+
+/* the red frame around the weather */
+.strip { font-weight: 700; letter-spacing: 0; text-transform: none; }
+body.live #wx { border-radius: 4.6vh; }
+#stage { background: #fff8f7; border-radius: 4vh; }

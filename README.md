@@ -76,13 +76,14 @@ The sign already knows this repository: open `http://doorsign.local/themes`, tap
 | `#wxSum` | Summary text and `.gear` chips |
 | `#wxSky` | `.skycard.suncard`, the moon `.skycard`, `#wxAur` |
 | `#wxHours`, `#wxDays` | Hour strip (`.hr`) and week (`.day`) |
-| `#frame`, `#stage`, `#bigmsg`, `#footer` | The On Air and message screen |
+| `#frame`, `.strip` | The pulsing red frame around the weather when someone is live or a message is up, and its text along the top and bottom. `body.live #wx` is the weather inside it (already scaled to fit: set corners and shadows, not size) |
+| `#stage`, `#bigmsg`, `#idle` | The middle of the screen when there's no weather to show |
 
 Variables: `--red`, `--red-dim` (pulsing border), `--idle`, `--pop` (chance of rain), `--up`, `--down` (pressure), `--aur-r`, `--aur-y`, `--aur-g` (set these on `#wx`), and the icon colors `--ic-sun`, `--ic-moon`, `--ic-cloud`, `--ic-wet`, `--ic-dark`, `--ic-rain`, `--ic-snow`, `--ic-bolt`, `--ic-hot`, `--ic-gust`, `--ic-ink`, `--ic-edge` (outline).
 
 ### Ground rules
 
-- **Keep On Air obvious.** Someone glancing at the sign has to know not to walk in, so keep the live screen red and big.
+- **Keep On Air obvious.** Someone glancing at the sign has to know not to walk in, so keep the frame red and its text big.
 - **No scripts and nothing from other servers.** The sign refuses `@import` and any `url()` that isn't a file in the theme's folder or a `data:` image.
 - **Limits:** 16 files, 1 MB each, 3 MB in total, 128 KB of CSS.
 - **Be kind to the hardware.** It's a single-core Atom drawing everything in software. Gradients and shadows are fine because they're only drawn when something changes. Avoid `backdrop-filter`, large blurs and CSS animations.

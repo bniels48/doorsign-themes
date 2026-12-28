@@ -23,5 +23,8 @@ body { font-family: "T-selawik", "Segoe UI", sans-serif; }
 .skycard .sk { text-transform: none; letter-spacing: 0; opacity: 1; color: #1e5a9c; font-weight: 400; font-size: 1.8vh; } .suncard .sk { font-size: 1.7vh; } .skycard .sv { font-weight: 600; } #wxAur .sv { font-size: 3vh; }
 #wxHours, #wxDays { padding: .35vh .4vw; } .hr .hn { text-transform: none; font-weight: 600; letter-spacing: 0; color: #1e5a9c; opacity: 1; } .hr .ht, .day .dh, .day .dn { font-weight: 600; }
 .day:first-child, .hr:first-child { border-radius: .4vh; box-shadow: inset 0 0 0 1px #7da2ce; background: linear-gradient(#ecf5fe, #cde4fc); } .day .dh, .day .dl { line-height: 1.15; }
-#frame { border-width: 36px; } body.live #footer { background: linear-gradient(#f58c93, #d8404b 48%, #b50f1c 50%, #d3222e); text-shadow: 0 1px 4px rgba(60,0,0,.8); font-weight: 600; letter-spacing: .04em; box-shadow: inset 0 0 0 1px rgba(255,255,255,.5); }
+
 #bigmsg { font-weight: 600; text-shadow: 0 0 14px #00203f, 0 2px 4px #00203f; } #idle { color: #fff; } #idle h1 { font-weight: 300; text-shadow: 0 0 12px rgba(0,30,70,.8); }
+/* the red frame around the weather */
+.strip { font-weight: 600; letter-spacing: .01em; text-shadow: 0 0 8px rgba(70,0,0,.9), 0 1px 3px rgba(70,0,0,.9); background: linear-gradient(rgba(255,255,255,.5), rgba(255,255,255,.16) 48%, transparent 50%); }
+body.live #wx { border-radius: .8vh; box-shadow: 0 0 0 .2vh rgba(255,255,255,.55), 0 0 0 .35vh rgba(70,0,8,.7); }

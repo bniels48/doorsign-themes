@@ -22,5 +22,8 @@ body { text-transform: lowercase; }
 #wxHours, #wxDays { background: none; border-radius: 0; padding: 0 5vw 0 0; } .hr, .day { text-align: left; }
 .hr .hn { text-transform: lowercase; font-weight: 400; opacity: .6; letter-spacing: 0; font-size: 1.9vh; } .hr .ht { font-weight: 400; font-size: 2.5vh; }
 .day .dn { font-weight: 300; font-size: 3vh; } .day .dn i { font-weight: 400; } .day .dh { font-weight: 600; } .hr svg { margin-left: -.3vh; } .day svg { margin-left: -.3vh; } .day .dp, .hr .hp { color: #ff8a3c; }
-#frame { border-width: 22px; } #footer { text-transform: lowercase; font-weight: 300; letter-spacing: -.03em; text-align: left; padding-left: .3em; }
+
 #bigmsg { text-transform: lowercase; font-weight: 300; letter-spacing: -.04em; text-align: left; padding: 0 5vw; } #idle { color: #fff; } #idle h1 { letter-spacing: -.04em; }
+/* the red frame around the weather */
+.strip { font-weight: 300; letter-spacing: -.03em; text-transform: lowercase; text-align: left; padding: 0 5vw; }
+#stage { background: #000; }

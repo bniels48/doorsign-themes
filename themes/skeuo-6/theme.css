@@ -36,7 +36,10 @@ body { text-shadow: 0 -1px 0 rgba(0,0,0,.55); }
 #wxDays { color: #1f2733; text-shadow: 0 1px 0 #fff; background: linear-gradient(#fff, #e9ebee); border: 1px solid #8b919b; border-radius: 1.4vh; box-shadow: 0 1px 0 rgba(255,255,255,.35), 0 2px 5px rgba(0,0,0,.5); padding: .7vh 0; --pop: #2560ae; }
 .day { border-left: 1px solid #c3c7ce; box-shadow: inset 1px 0 0 #fff; } .day:first-child { border-left: 0; box-shadow: none; }
 #wxDays { --ic-edge: #7d90a8; }
-#frame { background: #000; }
-body.live #footer { background: linear-gradient(#f07a80, #d62a34 49%, #b80f1a 50%, #c4141f); border-top: 1px solid #ffb3b6; border-bottom: 1px solid #5a060b; box-shadow: 0 2px 6px rgba(0,0,0,.6); text-shadow: 0 -2px 0 rgba(0,0,0,.45); }
+
+
 #bigmsg { text-shadow: 0 -2px 0 #000, 0 2px 0 rgba(255,255,255,.25); }
 #idle { color: #d5d9e0; } #idle h1 { font-weight: 700; }
+/* the red frame around the weather */
+.strip { font-weight: 700; letter-spacing: .02em; text-shadow: 0 -2px 0 rgba(0,0,0,.45); background: linear-gradient(rgba(255,255,255,.5), rgba(255,255,255,.14) 49%, transparent 50%); }
+body.live #wx { border-radius: 1.4vh; box-shadow: 0 0 0 .3vh rgba(60,0,5,.75), 0 .3vh 1.4vh .3vh rgba(0,0,0,.6); }

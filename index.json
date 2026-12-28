@@ -6,7 +6,7 @@
    "id": "aero-seven",
    "name": "Aero Seven",
    "author": "bniels48",
-   "version": "1.0",
+   "version": "1.1",
    "description": "Frosted glass window frames, soft blue light rays and a see-through taskbar. In the spirit of Windows 7.",
    "options": {
     "wallpaper": false,
@@ -15,7 +15,7 @@
    "files": [
     {
      "name": "preview.png",
-     "sha256": "98da88016c40a7305e0f466590e909172eb1f1e1f4257cb4a7c179b63c1cbeba"
+     "sha256": "2f6f1a1be5ad6858a6d1c16f43b917510b3665dd114c3494dd05dd5660392c2e"
     },
     {
      "name": "selawik-300.woff2",
@@ -31,11 +31,11 @@
     },
     {
      "name": "theme.css",
-     "sha256": "eb6cb3ab80fcf526721823b7216b230731d069b5e0127ea28281c3de5de8d9cb"
+     "sha256": "55089a9271912816b7f95e8f5cb8f3d42e8494e5940aee393298ac2b0d73af20"
     },
     {
      "name": "theme.json",
-     "sha256": "6164464d77e1a68a258e1f5254238484a3b2c8dcceef7be5b4762d3b8896cf92"
+     "sha256": "4e86f61115c62ddeb9a46475f97e934aaba06049d73818f0a7aa3a5732ffa7ed"
     }
    ]
   },
@@ -43,7 +43,7 @@
    "id": "blades",
    "name": "Blades",
    "author": "bniels48",
-   "version": "1.0",
+   "version": "1.1",
    "description": "Curved console blades stacked at the edges around a silver panel with a green glow. In the spirit of the original Xbox 360 dashboard.",
    "options": {
     "wallpaper": false,
@@ -68,15 +68,15 @@
     },
     {
      "name": "preview.png",
-     "sha256": "3d1ceb047c74fa94cc50f1ed63c4424d81ea67ca36eddb0672cd900e1b07a251"
+     "sha256": "7b31da0f6c84004f8c270eb0068915a6a593bb795f8fb224fddfdc7ec478f80f"
     },
     {
      "name": "theme.css",
-     "sha256": "a2c788497ef2a7d02e1fdd932c31885fd751527602c181981b2136a20c2d077a"
+     "sha256": "8dec2920f187d5ea9325c6cfe3a675da64cf4a7c042006752b31c01a9ab7776d"
     },
     {
      "name": "theme.json",
-     "sha256": "c768254e77578edac413d506bde958bdc468f56e9fcd1ab767f0dfd24c20206f"
+     "sha256": "53ac78789862ace157ead2b815fe5498b0a72e82ceb79ef063c5deb75feb0f68"
     }
    ]
   },
@@ -84,7 +84,7 @@
    "id": "bliss-desktop",
    "name": "Rolling Hills",
    "author": "bniels48",
-   "version": "1.0",
+   "version": "1.1",
    "description": "Blue title bars, cream windows and a green button on the taskbar, over a hill on a sunny day. In the spirit of Windows XP.",
    "options": {
     "wallpaper": false,
@@ -93,15 +93,15 @@
    "files": [
     {
      "name": "preview.png",
-     "sha256": "c97d657d9a4730848e0f76b549d258795451c48916909b0c690f2a161632875f"
+     "sha256": "fe55c337398b2c3cc78fc26bb351d411e8cb94e938d489ed5ef27f5921bc5528"
     },
     {
      "name": "theme.css",
-     "sha256": "d6ebf1a3643ec850c9eb1259183e95a716b6379af4121672c72d60676adbeb24"
+     "sha256": "9bc098f81f8c1a726e93c7a443cfa3bc53dd502edf48229dcac513f46c67458b"
     },
     {
      "name": "theme.json",
-     "sha256": "3d3fe88a73e69601f521011edcbd53ce9965a655b50e82a9709112947720ef2d"
+     "sha256": "c930eeba1fe3b434eadb76a33e8f8e12405a5189108dc65d2319cb7cf972c543"
     }
    ]
   },
@@ -109,7 +109,7 @@
    "id": "glass-27",
    "name": "Glass 27",
    "author": "bniels48",
-   "version": "1.0",
+   "version": "1.1",
    "description": "Floating panes of tinted glass with bright edges over a colorful sky. In the spirit of iOS 27.",
    "options": {
     "wallpaper": true,
@@ -138,15 +138,15 @@
     },
     {
      "name": "preview.png",
-     "sha256": "f72267ac4d43d48c7b2d952a4daf80dfb651a205d20a4804507ab8fc47716712"
+     "sha256": "5af0827fa65ecd225fdba707dfa885b927be6d46532d475f0119c4ac396e1c94"
     },
     {
      "name": "theme.css",
-     "sha256": "df977443a40ecfaa11755571465e99988e987e8e551587a758012103ee9c7177"
+     "sha256": "84187e164b9776e48428c59db84756e87866484725f36770001f9d1f5ec1ef03"
     },
     {
      "name": "theme.json",
-     "sha256": "d24c14b693fc52ec22c383ba71918985ba80a64a826ddd96d3378890f34ad48a"
+     "sha256": "3a9ba52aba3b4828fa971b1148ef5e5d27f26a3fdee4370da00e050c471f8bb2"
     }
    ]
   },
@@ -154,7 +154,7 @@
    "id": "material-you",
    "name": "Tonal",
    "author": "bniels48",
-   "version": "1.0",
+   "version": "1.1",
    "description": "Soft tonal shapes that take their color from the weather, with bold rounded type. In the spirit of Material Design.",
    "options": {
     "wallpaper": false,
@@ -163,7 +163,7 @@
    "files": [
     {
      "name": "preview.png",
-     "sha256": "0cd85acab7b0f537f15052549a4dd814d13ec4235c30612526291c2545256ab0"
+     "sha256": "710b96d3a219230e11c66aff69de56b00474c210ba68b9eb94a3b2620c08ecb1"
     },
     {
      "name": "roboto-400.woff2",
@@ -179,11 +179,11 @@
     },
     {
      "name": "theme.css",
-     "sha256": "2d7cfd777da32a4caa1692f46ee7c33d4149cb7f5695480c70b486412a770a76"
+     "sha256": "ae6b05a7c7f737665bfd1ca121b05c28c759a9e5573a49d4e5e328f511b3aa8c"
     },
     {
      "name": "theme.json",
-     "sha256": "023d3369168bed55f01b274406af0b8da54eac7edef2e721026ac30e8a3225c0"
+     "sha256": "425f67fe64283f4b42d434da27b2a5d9ac7bd8854ecebf46504eb739a1ad306b"
     }
    ]
   },
@@ -191,7 +191,7 @@
    "id": "material-you-dark",
    "name": "Tonal Dark",
    "author": "bniels48",
-   "version": "1.0",
+   "version": "1.1",
    "description": "Tonal's dark mode, still taking its color from the weather. In the spirit of Material Design.",
    "options": {
     "wallpaper": false,
@@ -200,7 +200,7 @@
    "files": [
     {
      "name": "preview.png",
-     "sha256": "121a8504e504ea7c65f574523084c2399a8cec6993cf0fe7e607ea11e6966f25"
+     "sha256": "5bcd945d04672122204d1d5bca20e455f825cfb50dbabb96ecb28b49a8dece12"
     },
     {
      "name": "roboto-400.woff2",
@@ -216,11 +216,11 @@
     },
     {
      "name": "theme.css",
-     "sha256": "3ce68666169ad7071520d03690c11dcbaacab35903e26b0ac8031422a7f30c3d"
+     "sha256": "2c1f470ae41a350f3c2e3b3091eea14229dbd71db55b3b977b83c8dbef5b5711"
     },
     {
      "name": "theme.json",
-     "sha256": "fb1c1b1b618f0bfbd0b3468b4d6a80078fce847376295fe608ab412cdc3f4032"
+     "sha256": "a041ca2de64a44cdc8c929bfbfdaa051d6345f1b3670038a86d3127c9ed152d1"
     }
    ]
   },
@@ -228,7 +228,7 @@
    "id": "metro-player",
    "name": "Metro Player",
    "author": "bniels48",
-   "version": "1.0",
+   "version": "1.1",
    "description": "Oversized lowercase type and flat color tiles on black, like a pocket music player from 2009. In the spirit of Zune and Metro.",
    "options": {
     "wallpaper": false,
@@ -237,7 +237,7 @@
    "files": [
     {
      "name": "preview.png",
-     "sha256": "6540ba84e2ee04fbbb59e8cf72aabbbe90510ba17a34742638f2b2ae82b44044"
+     "sha256": "5280ce6ff0395103613d44eb8c71f81546dd80fbeb461523318af9bc1140b89d"
     },
     {
      "name": "selawik-300.woff2",
@@ -253,11 +253,11 @@
     },
     {
      "name": "theme.css",
-     "sha256": "8d6d8a0f1596d19a584692a695d8c5e69edcf0942ce7804057e0f04edeaeee4a"
+     "sha256": "bfc4d51f8c34ae47ca3ad16e1a5c792e957eaa7e64d577208286d980d9097891"
     },
     {
      "name": "theme.json",
-     "sha256": "5bb37f9498e954256618c03a9f242d7557824edcfee7405ecbe14110fcb7002a"
+     "sha256": "5f81c86a482d81050825ecd149d098d1b96a9f28195f065083e4d127fb1ba686"
     }
    ]
   },
@@ -265,7 +265,7 @@
    "id": "minimal",
    "name": "Ultra Minimal",
    "author": "bniels48",
-   "version": "1.0",
+   "version": "1.1",
    "description": "Black, white and nothing else. Just the temperature, the day ahead and the week.",
    "options": {
     "wallpaper": false,
@@ -286,15 +286,15 @@
     },
     {
      "name": "preview.png",
-     "sha256": "6152c90db8485444dbb2498f6663a8c6bfec23456a70720e2e839c3775afaafb"
+     "sha256": "e0f8c97a8de1bb46ab6d8dfbafd293df73e4d038998435d86f510b2589dd0711"
     },
     {
      "name": "theme.css",
-     "sha256": "96702302c16304820bdc1a7cf89d56681e262a41ba0f88651bc05b538b0f5a04"
+     "sha256": "3ae0a83d07bceb07280c875698055b941cdf5988242f4db55b70d19ae4a35b44"
     },
     {
      "name": "theme.json",
-     "sha256": "1ee507c8829e32794134227cc47a43eec0036bb138cbbd2575cb356e7460d245"
+     "sha256": "fd9fd01ad89f6c9cfa2d495fc67eecc3f27537ceee6f878b00febc9ee7379736"
     }
    ]
   },
@@ -302,7 +302,7 @@
    "id": "minimal-max",
    "name": "Minimal Max",
    "author": "bniels48",
-   "version": "1.1",
+   "version": "1.2",
    "description": "The built-in layout with everything on it, in Ultra Minimal's black, white and thin type.",
    "options": {
     "wallpaper": false,
@@ -323,15 +323,15 @@
     },
     {
      "name": "preview.png",
-     "sha256": "27215e5f3e9a12c56e002abcb5e3a0feacaacca62020fc8dbf7ff25bdbeaf0f2"
+     "sha256": "3a0c01fc1e8de07bbf1755906154f0ab1c730e6037b1b5a81a406b2965fb7875"
     },
     {
      "name": "theme.css",
-     "sha256": "e944bee1c6a2424db8fe2eb10060ef503d0d4bda5eef831c225f055bf3722f9d"
+     "sha256": "83e146babb073957956f7f3338fbd91eabd4e526ec0b4f793f9c658bccd8afb2"
     },
     {
      "name": "theme.json",
-     "sha256": "20f40287ec74f46de7334540f4033cd34422a8b75731523b2310ace2f240ba03"
+     "sha256": "49a54cdc3b83d7f9ad44c53ae2591231d2cb21ac4ecf2463b4a07516dc2638ea"
     }
    ]
   },
@@ -339,7 +339,7 @@
    "id": "one-9",
    "name": "One 9",
    "author": "bniels48",
-   "version": "1.0",
+   "version": "1.1",
    "description": "Bright, roomy cards with squarer corners on a soft gradient, going dark on clear nights. In the spirit of One UI 9.",
    "options": {
     "wallpaper": false,
@@ -364,15 +364,15 @@
     },
     {
      "name": "preview.png",
-     "sha256": "56c0e5939235832834d019d0456629ce48bbf03e85f64b4477ad305fa6594e58"
+     "sha256": "a5cd900e968adff93f866300d1074da1f65bfc00b32dab9548f6cd5167921bb6"
     },
     {
      "name": "theme.css",
-     "sha256": "e0f071ef7f300a44579aa101635ed336d384d24c5dd9038158f099d298d00c7c"
+     "sha256": "0fc094bdbde1380759422d1d4526a2e4e417cb47d49ddb9506b800523245ac98"
     },
     {
      "name": "theme.json",
-     "sha256": "4baf21f77b5dab133df61368fcac9c4f3e0d8002f43d237f08436bb3ca74cfbb"
+     "sha256": "2797dd7218a6ba2d05f777d04b592e82a00f3eeb83b845ce05ff2b43dd3e098c"
     }
    ]
   },
@@ -380,7 +380,7 @@
    "id": "one-9-dark",
    "name": "One 9 Dark",
    "author": "bniels48",
-   "version": "1.0",
+   "version": "1.1",
    "description": "One 9 with the lights off, day and night: charcoal cards over deep blue. In the spirit of One UI 9 dark mode.",
    "options": {
     "wallpaper": false,
@@ -405,15 +405,15 @@
     },
     {
      "name": "preview.png",
-     "sha256": "f532d5030826622fbc30d30ee11328c04de3ccc8cfdc4c91708fe04a5d397cc8"
+     "sha256": "097e40b6a3c913625361335291cb25c84c6f543032d8b6d2af7d3f57c8505921"
     },
     {
      "name": "theme.css",
-     "sha256": "1d14522df16e9bc81c333c9bf964f49f13003c7e510beff3ce223132985734ee"
+     "sha256": "544cb82b1236f9dd5e60facb34330f5420cb5308f5031c614ac321a83509949b"
     },
     {
      "name": "theme.json",
-     "sha256": "ab90fe62cb5643c7e185b5026df2826740af9ecd9f1e1c72c6fcdc7e9799a0c2"
+     "sha256": "21708ab47167d6873028f3da6cf0fb2953a79081aa11da970fed9c493ec0eb73"
     }
    ]
   },
@@ -421,7 +421,7 @@
    "id": "skeuo-6",
    "name": "Skeuo 6",
    "author": "bniels48",
-   "version": "1.0",
+   "version": "1.1",
    "description": "Early-2010s phone realism: dark linen, glossy bars, a legal pad, stitched leather and grouped tables. In the spirit of iOS 6.",
    "options": {
     "wallpaper": false,
@@ -438,15 +438,15 @@
     },
     {
      "name": "preview.png",
-     "sha256": "88acb59f2a014a7cf3a53fd22b0f3eb027057ce4507b1873b045651267491578"
+     "sha256": "9a119ac9b5a05703f8d01ce3f7d6880e47d1df757fb485c803afb929c0e0584c"
     },
     {
      "name": "theme.css",
-     "sha256": "9119fc8a02151be6eb99d6d0eb913daf48bf183966a7e1b4906938635309b418"
+     "sha256": "c83dee58c62d460579eb00a3faca2863cba6ef8dcfbe5698e854b9da38b7c90f"
     },
     {
      "name": "theme.json",
-     "sha256": "de571ea6c3090ee18f98062f04339579f84328ec621efa65144aacd04b36c807"
+     "sha256": "6b682436ff988aa50ce37f439dd63877747227bc1efc4bc49da377bb86ab91e9"
     }
    ]
   },
@@ -454,7 +454,7 @@
    "id": "wiz",
    "name": "Wiz",
    "author": "bniels48",
-   "version": "1.0",
+   "version": "1.1",
    "description": "Glossy icon tiles, water ripples and glowing cyan lines, like a big-screen phone from 2012. In the spirit of TouchWiz.",
    "options": {
     "wallpaper": false,
@@ -463,7 +463,7 @@
    "files": [
     {
      "name": "preview.png",
-     "sha256": "90cba9a9c1a66fd2733d5fc97f4762fc95fb0963d12c2df4fac434fe78b20687"
+     "sha256": "a8f7a2ed35602a5c122dc8779122448b03131bb71fd06437f547ed74667f0d85"
     },
     {
      "name": "roboto-300.woff2",
@@ -483,11 +483,11 @@
     },
     {
      "name": "theme.css",
-     "sha256": "7505bc47ee9cc8d899bed98fe4b3f1d94d718c7f80c5e21b6e8696c119f005fe"
+     "sha256": "7fd2f9bd46502e6eed9797c81fe22714bc2b70ff25df8c458e79f8a54462ca57"
     },
     {
      "name": "theme.json",
-     "sha256": "73908b91efb3dfba1cd11c9593d9836250b8b87348fc066fcf930161603c8081"
+     "sha256": "060dd8886b5c15350e00767758d748806648e00fcdbfc54c0b40d746c783234e"
     }
    ]
   }

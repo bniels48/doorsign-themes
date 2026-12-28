@@ -2,7 +2,7 @@
   "id": "minimal-max",
   "name": "Minimal Max",
   "author": "bniels48",
-  "version": "1.1",
+  "version": "1.2",
   "description": "The built-in layout with everything on it, in Ultra Minimal's black, white and thin type.",
   "options": {
     "wallpaper": false,

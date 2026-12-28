@@ -29,8 +29,12 @@ body { font-family: "T-nunito-sans", sans-serif; }
 .skycard .sk { text-transform: none; letter-spacing: 0; color: var(--soft); opacity: 1; font-weight: 600; font-size: 1.7vh; } .skycard .ss { color: var(--soft); opacity: 1; } .skycard .ss[class*="lv-"] { color: inherit; }
 .hr .hn { text-transform: none; color: var(--soft); letter-spacing: 0; opacity: 1; font-weight: 600; }
 #wxDays { padding: .8vh 1vw; } #wxHours { padding: .7vh 1vw; } .day .dh, .day .dl, .hr .ht { line-height: 1.12; } .day svg, .hr svg { width: 3.6vh; height: 3.6vh; }
-#frame { background: #f3f5fb; border-width: 34px; } #stage { background: #f3f5fb; } #idle { color: #3b4256; } #bigmsg { color: #b30f22; letter-spacing: -.02em; text-transform: none; font-weight: 700; }
-#footer { text-transform: none; letter-spacing: 0; font-weight: 700; } body.live #footer { margin: 12px; border-radius: 26px; }
+ #stage { background: #f3f5fb; } #idle { color: #3b4256; } #bigmsg { color: #b30f22; letter-spacing: -.02em; text-transform: none; font-weight: 700; }
+
+/* the red frame around the weather */
+.strip { font-weight: 700; letter-spacing: 0; text-transform: none; }
+body.live #wx { border-radius: 3.6vh; }
+#stage { background: #f3f5fb; border-radius: 3vh; }
 
 /* ---------- dark ---------- */
 :root { --idle: #1b2030; --red-dim: #7a0f1a; }
@@ -41,5 +45,5 @@ body { font-family: "T-nunito-sans", sans-serif; }
 #wx.t-snow { background: radial-gradient(80% 44% at 0 20%, #34507c, transparent), radial-gradient(90% 46% at 100% 100%, #2a4a66, transparent), #10141f; }
 #wx.t-dawn, #wx.t-dusk { background: radial-gradient(90% 40% at 100% 0, #7a3f35, transparent), radial-gradient(80% 44% at 0 40%, #4a2f6e, transparent), #14101a; }
 #wx.t-clear-night, #wx.t-storm { background: radial-gradient(80% 44% at 0 20%, #2c3a78, transparent), radial-gradient(90% 46% at 100% 100%, #17404a, transparent), #0c0f19; }
-#wx #wxCond { color: #8fb6ff; } .gear { background: rgba(120,160,255,.2); }
-#frame, #stage { background: #0f121d; } #idle { color: #cdd5ea; } #bigmsg { color: #ff6b78; }
+#wx #wxCond { color: #8fb6ff; } .gear { background: rgba(120,160,255,.2); } #stage { background: #0f121d; }
+ #idle { color: #cdd5ea; } #bigmsg { color: #ff6b78; }

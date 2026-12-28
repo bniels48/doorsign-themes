@@ -2,7 +2,7 @@
   "id": "bliss-desktop",
   "name": "Rolling Hills",
   "author": "bniels48",
-  "version": "1.0",
+  "version": "1.1",
   "description": "Blue title bars, cream windows and a green button on the taskbar, over a hill on a sunny day. In the spirit of Windows XP.",
   "options": {
     "wallpaper": false,

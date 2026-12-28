@@ -2,7 +2,7 @@
   "id": "material-you-dark",
   "name": "Tonal Dark",
   "author": "bniels48",
-  "version": "1.0",
+  "version": "1.1",
   "description": "Tonal's dark mode, still taking its color from the weather. In the spirit of Material Design.",
   "options": {
     "wallpaper": false,
