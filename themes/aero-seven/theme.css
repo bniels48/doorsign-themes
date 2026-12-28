@@ -1,0 +1,27 @@
+/* Aero Seven, a theme for netbook-onair-sign */
+@font-face { font-family: "T-selawik"; font-weight: 300; src: url("selawik-300.woff2") format("woff2"); }
+@font-face { font-family: "T-selawik"; font-weight: 400; src: url("selawik-400.woff2") format("woff2"); }
+@font-face { font-family: "T-selawik"; font-weight: 600; src: url("selawik-600.woff2") format("woff2"); }
+body { font-family: "T-selawik", "Segoe UI", sans-serif; }
+:root { --red: #d3222e; --red-dim: #6f0c13; --idle: #14598f; }
+#wx, #wx[class], #stage { background: conic-gradient(from 150deg at 42% 44%, transparent 0 6%, rgba(180,235,255,.28) 9%, transparent 13% 24%, rgba(140,225,255,.22) 28%, transparent 33% 52%, rgba(190,240,255,.25) 56%, transparent 61% 80%, rgba(150,230,255,.22) 84%, transparent 90%), radial-gradient(75% 46% at 42% 44%, #6fd3f5, #2a93d2 42%, #0f5ea6 75%, #0a3f7c); }
+#wx.t-cloud, #wx.t-rain, #wx.t-sleet, #wx.t-snow, #wx.t-fog { background: radial-gradient(75% 46% at 42% 40%, #b7d3e6, #6c94b5 48%, #38597c 80%, #263f5e); }
+#wx.t-clear-night, #wx.t-storm { background: radial-gradient(75% 46% at 42% 44%, #2a6ea8, #123f74 45%, #071d42 78%, #040f27); }
+#wx.t-dawn, #wx.t-dusk { background: radial-gradient(75% 46% at 42% 44%, #ffd7a1, #dd8a6a 40%, #6b4c8f 75%, #2f2a66); }
+#wx { padding: 1.2vh 3vw 0; gap: .85vh; color: #1b2a3a; --aur-r: #b8202b; --aur-y: #8a6200; --aur-g: #1b7a3a; --pop: #1466b8; --up: #1b7a3a; --down: #a85000; --ic-ink: #45607c; --ic-gust: #2a86d2; --ic-snow: #63a8ea; }
+#wx { --ic-edge: #7f9dbd; }
+#wxTop { order: 9; margin: .3vh -3vw 0; height: 5.4vh; align-items: center; padding: 0 3vw; color: #fff; font-weight: 400; text-shadow: 0 0 6px #000, 0 1px 2px #000; background: linear-gradient(rgba(255,255,255,.45), rgba(255,255,255,.12) 48%, rgba(0,10,30,.35) 50%, rgba(0,10,30,.5)); border-top: 1px solid rgba(255,255,255,.6); box-shadow: 0 -1px 0 rgba(0,20,50,.7); }
+#wxPlace { font-weight: 600; font-size: 2.6vh; letter-spacing: 0; border: 1px solid rgba(255,255,255,.55); border-radius: .6vh; padding: .35vh 2.6vw; background: linear-gradient(rgba(255,255,255,.42), rgba(255,255,255,.1) 50%, rgba(80,190,255,.18) 51%, rgba(130,220,255,.45)); box-shadow: 0 0 0 1px rgba(0,20,50,.6); }
+#wxTime { font-size: 2.1vh; }
+#wxHead, #wxSum, #wxHours, #wxDays, .skycard { background: linear-gradient(#fff, #f3f8fd); border: .85vh solid rgba(196,226,250,.55); border-radius: 1.1vh; background-clip: padding-box; box-shadow: 0 0 0 1px rgba(10,40,75,.6), inset 0 0 0 1px rgba(20,60,100,.55), 0 4px 12px rgba(0,20,50,.4); }
+#wxHead { padding: .5vh 3vw .6vh; } #wxSum { padding: .7vh 3vw .8vh; }
+#wxCond { font-weight: 400; color: #003399; font-size: 3.5vh; }
+#wxTemp { font-weight: 300; } #wxFeels { border-left-color: #cfdbe8; } #wxFeels b { font-weight: 600; } #wxHL { font-weight: 600; font-size: 3.4vh; } #wxHL b { font-weight: 400; letter-spacing: 0; text-transform: none; }
+#wxSumText { font-weight: 400; font-size: 2.9vh; }
+.gear { border: 1px solid #707070; border-radius: .5vh; background: linear-gradient(#f2f2f2, #ebebeb 49%, #ddd 50%, #cfcfcf); box-shadow: inset 0 0 0 1px #fcfcfc; } .gear span { text-transform: none; font-weight: 400; letter-spacing: 0; font-size: 1.9vh; }
+#wxSky { gap: .85vh 2vw; } .skycard { padding: .35vh 2.2vw; border-width: .6vh; } .skycard.suncard { padding: .3vh 3vw; border-width: .6vh; }
+.skycard .sk { text-transform: none; letter-spacing: 0; opacity: 1; color: #1e5a9c; font-weight: 400; font-size: 1.8vh; } .suncard .sk { font-size: 1.7vh; } .skycard .sv { font-weight: 600; } #wxAur .sv { font-size: 3vh; }
+#wxHours, #wxDays { padding: .35vh .4vw; } .hr .hn { text-transform: none; font-weight: 600; letter-spacing: 0; color: #1e5a9c; opacity: 1; } .hr .ht, .day .dh, .day .dn { font-weight: 600; }
+.day:first-child, .hr:first-child { border-radius: .4vh; box-shadow: inset 0 0 0 1px #7da2ce; background: linear-gradient(#ecf5fe, #cde4fc); } .day .dh, .day .dl { line-height: 1.15; }
+#frame { border-width: 36px; } body.live #footer { background: linear-gradient(#f58c93, #d8404b 48%, #b50f1c 50%, #d3222e); text-shadow: 0 1px 4px rgba(60,0,0,.8); font-weight: 600; letter-spacing: .04em; box-shadow: inset 0 0 0 1px rgba(255,255,255,.5); }
+#bigmsg { font-weight: 600; text-shadow: 0 0 14px #00203f, 0 2px 4px #00203f; } #idle { color: #fff; } #idle h1 { font-weight: 300; text-shadow: 0 0 12px rgba(0,30,70,.8); }

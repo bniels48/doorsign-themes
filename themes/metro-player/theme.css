@@ -1,0 +1,26 @@
+/* Metro Player, a theme for netbook-onair-sign */
+@font-face { font-family: "T-selawik"; font-weight: 300; src: url("selawik-300.woff2") format("woff2"); }
+@font-face { font-family: "T-selawik"; font-weight: 400; src: url("selawik-400.woff2") format("woff2"); }
+@font-face { font-family: "T-selawik"; font-weight: 600; src: url("selawik-600.woff2") format("woff2"); }
+body { font-family: "T-selawik", "Segoe UI", sans-serif; }
+:root { --red: #e51400; --red-dim: #7a0b00; --idle: #1a1a1a; --hot1: #f0268c; --hot2: #ff7a00; --pop: #fff; --up: #fff; --down: #fff; --ic-knock: transparent; }
+body { text-transform: lowercase; }
+#wx, #wx[class] { background: radial-gradient(90% 40% at 100% 0, rgba(240,38,140,.34), transparent), radial-gradient(70% 36% at 0 34%, rgba(255,122,0,.2), transparent), #000; padding: 1.4vh 0 2vh 5vw; gap: 1vh; }
+#wxTop { text-shadow: none; font-weight: 400; padding: 0 5vw 0 0; font-size: 2.1vh; }
+#wxPlace { font-size: 2.6vh; font-weight: 600; letter-spacing: 0; } #wxTime { opacity: .65; }
+#wxHead { background: none; border-radius: 0; padding: 0; gap: .6vh; overflow: hidden; }
+#wxCond { text-align: left; font-size: 8.2vh; font-weight: 300; line-height: 1.34; letter-spacing: -.045em; white-space: nowrap; margin: -1.4vh 0 -1.2vh; color: transparent; background: linear-gradient(95deg, var(--hot1), var(--hot2) 85%); background-clip: text; -webkit-background-clip: text; }
+#wxHero { gap: 3vw; padding-right: 5vw; } #wxIcon { width: 8vh; height: 8vh; } #wxTemp { font-weight: 300; font-size: 11vh; letter-spacing: -.05em; } #wxTemp .u { display: none; }
+#wxFeels { border: 0; padding-left: 3vw; } #wxFeels b { font-weight: 600; } #wxFeels .sm { opacity: .65; font-size: .62em; margin-left: .55em; }
+#wxHL { justify-content: flex-start; gap: 6vw; font-weight: 300; } #wxHL b { font-weight: 400; letter-spacing: 0; opacity: .6; text-transform: lowercase; } #wxHL i { font-weight: 400; }
+#wxSum { background: none; padding: 0 5vw 0 0; text-align: left; } #wxSumText { font-weight: 400; font-size: 2.9vh; line-height: 1.2; }
+#wxGear { justify-content: flex-start; } .gear { background: #333; border-radius: 0; } .gear span { text-transform: lowercase; font-weight: 400; letter-spacing: 0; font-size: 1.9vh; }
+#wxSky { margin-right: 5vw; gap: 1vh 1vh; }
+.skycard { border-radius: 0; background: #7d3cb5; align-items: center; padding: .9vh 2.6vw; } .skycard.suncard { background: linear-gradient(90deg, #e3177b, #e85d00); padding: .7vh 2.6vw; } #wxAur { background: #00718c; }
+#wx { --aur-r: #fff; --aur-y: #fff3a0; --aur-g: #a9ffc4; }
+.skycard .sk { text-transform: lowercase; letter-spacing: 0; opacity: .9; font-weight: 400; font-size: 1.9vh; } .suncard .sk { font-size: 1.8vh; } .skycard .sv { font-weight: 600; } #wxAur .sv { font-weight: 300; font-size: 4vh; }
+#wxHours, #wxDays { background: none; border-radius: 0; padding: 0 5vw 0 0; } .hr, .day { text-align: left; }
+.hr .hn { text-transform: lowercase; font-weight: 400; opacity: .6; letter-spacing: 0; font-size: 1.9vh; } .hr .ht { font-weight: 400; font-size: 2.5vh; }
+.day .dn { font-weight: 300; font-size: 3vh; } .day .dn i { font-weight: 400; } .day .dh { font-weight: 600; } .hr svg { margin-left: -.3vh; } .day svg { margin-left: -.3vh; } .day .dp, .hr .hp { color: #ff8a3c; }
+#frame { border-width: 22px; } #footer { text-transform: lowercase; font-weight: 300; letter-spacing: -.03em; text-align: left; padding-left: .3em; }
+#bigmsg { text-transform: lowercase; font-weight: 300; letter-spacing: -.04em; text-align: left; padding: 0 5vw; } #idle { color: #fff; } #idle h1 { letter-spacing: -.04em; }

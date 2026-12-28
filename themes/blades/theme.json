@@ -1,0 +1,11 @@
+{
+  "id": "blades",
+  "name": "Blades",
+  "author": "bniels48",
+  "version": "1.0",
+  "description": "Curved console blades stacked at the edges around a silver panel with a green glow. In the spirit of the original Xbox 360 dashboard.",
+  "options": {
+    "wallpaper": false,
+    "icons": "glossy"
+  }
+}

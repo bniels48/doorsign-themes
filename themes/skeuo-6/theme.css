@@ -1,0 +1,42 @@
+/* Skeuo 6, a theme for netbook-onair-sign */
+@font-face { font-family: "T-arimo"; font-weight: 400; src: url("arimo-400.woff2") format("woff2"); }
+@font-face { font-family: "T-arimo"; font-weight: 700; src: url("arimo-700.woff2") format("woff2"); }
+body { font-family: "T-arimo", "Helvetica Neue", Helvetica, sans-serif; }
+:root { --red: #c4141f; --red-dim: #7d0a12; --idle: #2d3138; }
+body { text-shadow: 0 -1px 0 rgba(0,0,0,.55); }
+#wx, #wx[class], #stage { background-color: #33363c;
+  background-image: repeating-linear-gradient(0deg, rgba(255,255,255,.045) 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, rgba(0,0,0,.16) 0 1px, transparent 1px 3px), radial-gradient(120% 70% at 50% 20%, rgba(255,255,255,.16), rgba(0,0,0,.35)); }
+#wx { padding: 0 3vw 1.6vh; gap: 1vh; }
+#wxTop { margin: 0 -3vw; padding: .9vh 3.5vw; align-items: center; text-shadow: 0 -1px 0 rgba(0,0,0,.5);
+  background: linear-gradient(#c3cddb, #9aabc1 49%, #8096b2 50%, #6b83a3); border-top: 1px solid #e1e7ef; border-bottom: 1px solid #2d3a4c; box-shadow: 0 3px 6px rgba(0,0,0,.5); }
+#wxTop span { white-space: nowrap; }
+#wxTime { font-weight: 700; font-size: 2vh; background: linear-gradient(#7f98ba, #5b7aa5 50%, #48699a 51%, #4a6da0); border: 1px solid #34507a; border-radius: .8vh; padding: .5vh 2vw; box-shadow: inset 0 1px 2px rgba(0,0,0,.45), 0 1px 0 rgba(255,255,255,.35); }
+#wxHead { position: relative; overflow: hidden; border: 1px solid #14325c; border-radius: 1.8vh; box-shadow: 0 3px 7px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.65);
+  background: linear-gradient(#5b9ae0, #2f6fc0 60%, #2560ae); }
+#wx.t-clear-night #wxHead, #wx.t-storm #wxHead { background: linear-gradient(#4c5688, #262d58 60%, #1b2147); }
+#wx.t-cloud #wxHead, #wx.t-fog #wxHead, #wx.t-snow #wxHead, #wx.t-rain #wxHead, #wx.t-sleet #wxHead { background: linear-gradient(#7c90ab, #4a617f 60%, #3c526e); }
+#wxHead::before { content: ""; position: absolute; left: -10%; right: -10%; top: -62%; height: 100%; border-radius: 50%; background: linear-gradient(rgba(255,255,255,.55), rgba(255,255,255,.13)); }
+#wxHead > * { position: relative; }
+#wxTemp { font-weight: 700; font-size: 8.6vh; text-shadow: 0 3px 4px rgba(0,0,0,.45); }
+#wxTemp .u { font-weight: 700; font-size: 4vh; }
+#wxHead, #wxSum, .skycard, #wxHours, #wxDays { flex-shrink: 0; }
+.hr svg, .day svg { width: 3.5vh; height: 3.5vh; } .day .dh, .day .dl, .hr .ht { line-height: 1.08; } #wxHL { font-size: 3.4vh; }
+#wxIcon, .hr svg, .day svg { filter: drop-shadow(0 2px 2px rgba(0,0,0,.45)); }
+#wxSum { color: #2b2620; text-shadow: none; border-radius: .6vh; border-top: 1.5vh solid #6b3a1c; padding: .6vh 4vw 1vh 11vw; text-align: left; box-shadow: 0 3px 7px rgba(0,0,0,.55);
+  background: linear-gradient(90deg, transparent 8.6vw, #d98c84 8.6vw, #d98c84 calc(8.6vw + 1px), transparent calc(8.6vw + 1px), transparent calc(8.6vw + 4px), #d98c84 calc(8.6vw + 4px), #d98c84 calc(8.6vw + 5px), transparent calc(8.6vw + 5px)), repeating-linear-gradient(#fbf3a6 0 2.9vh, #cbb98a 2.9vh calc(2.9vh + 1px)); }
+#wxSumText { font-weight: 700; font-size: 2.6vh; }
+#wxGear { justify-content: flex-start; }
+.gear { color: #fff; text-shadow: 0 -1px 0 rgba(0,0,0,.6); border: 1px solid #1c1f24; border-radius: 1vh; background: linear-gradient(#7b828c, #4b515a 50%, #353a41 51%, #3f454d); box-shadow: inset 0 1px 0 rgba(255,255,255,.4); }
+#wxSky { gap: 1vh 2.5vw; }
+.skycard { background: linear-gradient(#53575e, #26282c 50%, #101113 51%, #1c1d20); border: 1px solid #000; border-radius: 1.4vh; box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 2px 4px rgba(0,0,0,.5); }
+.skycard.suncard { position: relative; background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.12), transparent 60%), linear-gradient(#9a5a2c, #7a4119); border-color: #3d1f0a; padding: .9vh 4vw; }
+.suncard::before { content: ""; position: absolute; inset: 4px; border: 2px dashed #e6c08d; border-radius: 1vh; opacity: .75; }
+.skycard .sk { opacity: .85; letter-spacing: .06em; }
+#wxHours { background: linear-gradient(#53575e, #26282c 50%, #101113 51%, #1c1d20); border: 1px solid #000; border-radius: 1.4vh; box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 2px 4px rgba(0,0,0,.5); }
+#wxDays { color: #1f2733; text-shadow: 0 1px 0 #fff; background: linear-gradient(#fff, #e9ebee); border: 1px solid #8b919b; border-radius: 1.4vh; box-shadow: 0 1px 0 rgba(255,255,255,.35), 0 2px 5px rgba(0,0,0,.5); padding: .7vh 0; --pop: #2560ae; }
+.day { border-left: 1px solid #c3c7ce; box-shadow: inset 1px 0 0 #fff; } .day:first-child { border-left: 0; box-shadow: none; }
+#wxDays { --ic-edge: #7d90a8; }
+#frame { background: #000; }
+body.live #footer { background: linear-gradient(#f07a80, #d62a34 49%, #b80f1a 50%, #c4141f); border-top: 1px solid #ffb3b6; border-bottom: 1px solid #5a060b; box-shadow: 0 2px 6px rgba(0,0,0,.6); text-shadow: 0 -2px 0 rgba(0,0,0,.45); }
+#bigmsg { text-shadow: 0 -2px 0 #000, 0 2px 0 rgba(255,255,255,.25); }
+#idle { color: #d5d9e0; } #idle h1 { font-weight: 700; }

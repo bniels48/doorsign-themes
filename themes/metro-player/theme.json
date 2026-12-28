@@ -1,0 +1,11 @@
+{
+  "id": "metro-player",
+  "name": "Metro Player",
+  "author": "bniels48",
+  "version": "1.0",
+  "description": "Oversized lowercase type and flat color tiles on black, like a pocket music player from 2009. In the spirit of Zune and Metro.",
+  "options": {
+    "wallpaper": false,
+    "icons": "line"
+  }
+}

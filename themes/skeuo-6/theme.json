@@ -1,0 +1,11 @@
+{
+  "id": "skeuo-6",
+  "name": "Skeuo 6",
+  "author": "bniels48",
+  "version": "1.0",
+  "description": "Early-2010s phone realism: dark linen, glossy bars, a legal pad, stitched leather and grouped tables. In the spirit of iOS 6.",
+  "options": {
+    "wallpaper": false,
+    "icons": "glossy"
+  }
+}

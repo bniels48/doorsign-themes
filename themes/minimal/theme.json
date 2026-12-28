@@ -1,0 +1,11 @@
+{
+  "id": "minimal",
+  "name": "Ultra Minimal",
+  "author": "bniels48",
+  "version": "1.0",
+  "description": "Black, white and nothing else. Just the temperature, the day ahead and the week.",
+  "options": {
+    "wallpaper": false,
+    "icons": "line"
+  }
+}

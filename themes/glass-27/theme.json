@@ -1,0 +1,11 @@
+{
+  "id": "glass-27",
+  "name": "Glass 27",
+  "author": "bniels48",
+  "version": "1.0",
+  "description": "Floating panes of tinted glass with bright edges over a colorful sky. In the spirit of iOS 27.",
+  "options": {
+    "wallpaper": true,
+    "icons": "flat"
+  }
+}

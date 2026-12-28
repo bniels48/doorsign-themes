@@ -1,0 +1,32 @@
+/* Wiz, a theme for netbook-onair-sign */
+@font-face { font-family: "T-roboto"; font-weight: 300; src: url("roboto-300.woff2") format("woff2"); }
+@font-face { font-family: "T-roboto"; font-weight: 400; src: url("roboto-400.woff2") format("woff2"); }
+@font-face { font-family: "T-roboto"; font-weight: 500; src: url("roboto-500.woff2") format("woff2"); }
+@font-face { font-family: "T-roboto"; font-weight: 700; src: url("roboto-700.woff2") format("woff2"); }
+body { font-family: "T-roboto", sans-serif; }
+:root { --red: #e3122a; --red-dim: #7e0614; --idle: #0b3c52; --pop: #7fe7ff; --up: #b4f04c; --down: #ffcf3f; }
+#wx, #wx[class], #stage { background:
+  radial-gradient(ellipse 34% 6% at 74% 88%, transparent 60%, rgba(255,255,255,.28) 66%, transparent 74%), radial-gradient(ellipse 58% 11% at 74% 88%, transparent 72%, rgba(255,255,255,.2) 77%, transparent 83%), radial-gradient(ellipse 86% 17% at 74% 88%, transparent 82%, rgba(255,255,255,.14) 86%, transparent 91%),
+  radial-gradient(90% 45% at 20% 0, #a8ecd8, transparent), linear-gradient(#2aa5b8, #0c6f97 45%, #064a78 75%, #03355c); }
+#wx.t-clear-night, #wx.t-storm { background: radial-gradient(ellipse 58% 11% at 74% 88%, transparent 72%, rgba(120,220,255,.25) 77%, transparent 83%), radial-gradient(90% 45% at 20% 0, #1c6a86, transparent), linear-gradient(#0a3552, #061d38 60%, #020c1c); }
+#wx { padding: 0 3vw 1.6vh; gap: 1vh; }
+#wxTop { margin: 0 -3vw; padding: .7vh 3.5vw; background: #000; text-shadow: none; font-weight: 500; font-size: 2.1vh; align-items: center; }
+#wxPlace { font-size: 2.3vh; font-weight: 500; }
+#wxTime { color: #c9f3ff; }
+#wxHead { background: linear-gradient(rgba(255,255,255,.30), rgba(255,255,255,.10) 50%, rgba(0,0,0,.10) 50%, rgba(0,0,0,.22)); border: 1px solid rgba(255,255,255,.5); border-radius: 1.2vh; text-shadow: 0 2px 3px rgba(0,0,0,.5); box-shadow: 0 2px 8px rgba(0,0,0,.35); }
+#wxTemp { font-weight: 300; font-size: 10vh; } #wxIcon { width: 11vh; height: 11vh; filter: drop-shadow(0 3px 3px rgba(0,0,0,.4)); } #wxHero { gap: 1.2vw; }
+#wxCond { font-weight: 500; }
+#wxSum, .skycard, #wxHours, #wxDays { background: linear-gradient(rgba(20,28,38,.86), rgba(6,10,16,.9)); border-radius: .9vh; border: 1px solid rgba(255,255,255,.2); border-top: 2px solid #27c7ee; box-shadow: 0 2px 6px rgba(0,0,0,.35); }
+#wxSumText { font-weight: 400; font-size: 2.9vh; }
+.gear { border-radius: 1.2vh; border: 1px solid rgba(255,255,255,.6); background: linear-gradient(#8bdc4f, #4aa81b 50%, #36920b 51%, #4db31c); text-shadow: 0 1px 1px rgba(0,0,0,.5); }
+.gear:nth-child(2) { background: linear-gradient(#ffbf57, #f28a0c 50%, #dd7200 51%, #f0870f); } .gear:nth-child(3) { background: linear-gradient(#ff8dbb, #e5307c 50%, #cf1766 51%, #e2307a); }
+.skycard .sk { color: #54d6f7; opacity: 1; letter-spacing: .02em; font-weight: 500; }
+.hr .hn { color: #54d6f7; opacity: 1; font-weight: 500; letter-spacing: 0; }
+.hr svg, .day svg { width: 5vh; height: 5vh; padding: .4vh; margin: .25vh 0; border-radius: 1.2vh; border: 1px solid rgba(255,255,255,.75); box-shadow: 0 1px 3px rgba(0,0,0,.6);
+  background: linear-gradient(#7fd4fb, #2a9be0 50%, #0d7fca 51%, #38aaf0); }
+.day:nth-child(3n+2) svg, .hr:nth-child(3n+3) svg { background: linear-gradient(#a5e36c, #5cb226 50%, #45980f 51%, #6cc433); }
+.day:nth-child(3n+3) svg, .hr:nth-child(3n+2) svg { background: linear-gradient(#b8a1f0, #7a55d1 50%, #6238bf 51%, #8a66e0); }
+#wxDays { padding: .5vh .3vw; } #wxHours { padding: .5vh .3vw; } .day .dh { line-height: 1.1; } .day .dl { line-height: 1.1; }
+#frame { border-width: 40px; }
+body.live #footer { background: linear-gradient(#ff7a86, #e3122a 50%, #b70518 51%, #d60f26); text-shadow: 0 2px 3px rgba(0,0,0,.5); font-weight: 700; letter-spacing: .06em; border: 1px solid rgba(255,255,255,.4); }
+#bigmsg { text-shadow: 0 3px 5px rgba(0,0,0,.6); font-weight: 700; } #idle { color: #e4fbff; } #idle h1 { text-shadow: 0 2px 4px rgba(0,0,0,.5); }

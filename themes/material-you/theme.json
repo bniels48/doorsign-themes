@@ -1,0 +1,11 @@
+{
+  "id": "material-you",
+  "name": "Tonal",
+  "author": "bniels48",
+  "version": "1.0",
+  "description": "Soft tonal shapes that take their color from the weather, with bold rounded type. In the spirit of Material Design.",
+  "options": {
+    "wallpaper": false,
+    "icons": "flat"
+  }
+}

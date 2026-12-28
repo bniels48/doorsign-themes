@@ -1,0 +1,11 @@
+{
+  "id": "wiz",
+  "name": "Wiz",
+  "author": "bniels48",
+  "version": "1.0",
+  "description": "Glossy icon tiles, water ripples and glowing cyan lines, like a big-screen phone from 2012. In the spirit of TouchWiz.",
+  "options": {
+    "wallpaper": false,
+    "icons": "glossy"
+  }
+}

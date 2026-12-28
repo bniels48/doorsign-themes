@@ -1,0 +1,34 @@
+/* Rolling Hills, a theme for netbook-onair-sign */
+:root { --red: #d8210f; --red-dim: #7b1107; --idle: #0a55dd; --tb: linear-gradient(#0997ff, #0053ee 9%, #0050ee 40%, #0066ff 88%, #0066ff 93%, #005bff 95%, #003dd7); }
+body { font-family: Tahoma, Verdana, "DejaVu Sans Condensed", "DejaVu Sans", sans-serif; }
+#wx, #wx[class], #stage { background:
+  radial-gradient(ellipse 16% 2.6% at 24% 9%, #fff 30%, transparent), radial-gradient(ellipse 22% 2.2% at 34% 11%, rgba(255,255,255,.9) 20%, transparent), radial-gradient(ellipse 20% 2.4% at 80% 24%, rgba(255,255,255,.85) 20%, transparent),
+  radial-gradient(ellipse 120% 42% at 92% 104%, #8fcf3c 0, #5fa81f 78%, #4d9417 99%, transparent 100%), radial-gradient(ellipse 130% 50% at 6% 110%, #76bd2b 0, #4b9016 99%, transparent 100%), linear-gradient(#2f6fdc, #7fb4f6 45%, #d6e9ff 72%); }
+#wx.t-cloud, #wx.t-rain, #wx.t-sleet, #wx.t-snow, #wx.t-fog { background: radial-gradient(ellipse 30% 5% at 24% 9%, #f2f6fb 30%, transparent), radial-gradient(ellipse 40% 5% at 74% 17%, #e8eef6 20%, transparent), radial-gradient(ellipse 120% 42% at 92% 104%, #83b35a 0, #5d8c3a 99%, transparent 100%), radial-gradient(ellipse 130% 50% at 6% 110%, #6f9f47 0, #4d7a2c 99%, transparent 100%), linear-gradient(#7189ab, #b9c8db 60%); }
+#wx.t-clear-night, #wx.t-storm { background: radial-gradient(ellipse 120% 42% at 92% 104%, #2f5a2c 0, #1b3a1c 99%, transparent 100%), radial-gradient(ellipse 130% 50% at 6% 110%, #274c25 0, #152f17 99%, transparent 100%), linear-gradient(#060d33, #1f3a82 65%); }
+#wx.t-dawn, #wx.t-dusk { background: radial-gradient(ellipse 120% 42% at 92% 104%, #7a9a3a 0, #4e6f22 99%, transparent 100%), radial-gradient(ellipse 130% 50% at 6% 110%, #5f8430 0, #3b5c1a 99%, transparent 100%), linear-gradient(#3b4f9f, #f3a97c 65%); }
+#wx { padding: 1.1vh 2.5vw 0; gap: .7vh; color: #111;
+  --aur-r: #c01707; --aur-y: #8a6200; --aur-g: #1d7d15; --pop: #0046d5; --up: #1d7d15; --down: #b34700; --ic-ink: #44506b; --ic-gust: #2a6fe0; --ic-snow: #5b9bf0; --ic-hot: #d8210f; }
+#wx { --ic-edge: #6f8fb8; }
+#wxTop { order: 9; margin: .3vh -2.5vw 0; padding: 0; height: 5vh; align-items: stretch; text-shadow: none; color: #fff; background: linear-gradient(#1f2f86, #3165c4 3%, #3682e5 6%, #4490e6 10%, #3883e5 12%, #2b71e0 15%, #2663da 18%, #235bd6 20%, #2258d5 38%, #245ddb 86%, #1941a5); }
+#wxPlace { display: flex; align-items: center; padding: 0 5vw 0 3vw; border-radius: 0 1.6vh 1.6vh 0; font-size: 2.5vh; font-style: italic; font-weight: 700; text-shadow: 1px 2px 2px rgba(0,0,0,.6); background: linear-gradient(#5eac56, #3c873c 8%, #3f9a3f 45%, #3fa53f 80%, #2d7a2d); box-shadow: inset 0 2px 3px rgba(255,255,255,.45), inset -3px -3px 6px rgba(0,0,0,.35); }
+#wxTime { display: flex; align-items: center; padding: 0 3vw; font-size: 2vh; font-weight: 400; background: linear-gradient(#0c59b9, #139ee9 8%, #18b5f2 12%, #139beb 18%, #1290e8 80%, #0d8dea 88%, #095bc9); border-left: 1px solid #0a3f88; box-shadow: inset 2px 0 2px rgba(255,255,255,.4); }
+#wxHead, #wxSum, #wxHours, #wxDays, .skycard.suncard { position: relative; background: #ece9d8; border: 3px solid #0550e6; border-radius: 1vh 1vh 0 0; box-shadow: 2px 3px 7px rgba(0,0,0,.4); }
+#wxHead, #wxSum, #wxHours, #wxDays { padding-top: 3.5vh; }
+#wxHead::before, #wxSum::before, #wxHours::before, #wxDays::before { content: "Weather"; position: absolute; left: -3px; right: -3px; top: -3px; height: 3.2vh; line-height: 3.1vh; padding: 0 1.4vw; text-align: left; font-size: 1.75vh; font-weight: 700; color: #fff; text-shadow: 1px 1px 1px #0f1089; background: var(--tb); border-radius: 1vh 1vh 0 0; }
+#wxSum::before { content: "Outlook"; } #wxHours::before { content: "Next few hours"; } #wxDays::before { content: "Next 7 days"; }
+#wxHead::after, #wxSum::after, #wxHours::after, #wxDays::after { content: "\2715"; position: absolute; right: .3vh; top: -.1vh; width: 2.6vh; height: 2.6vh; line-height: 2.45vh; text-align: center; font-size: 1.7vh; font-weight: 700; color: #fff; border: 1px solid #fff; border-radius: .5vh; background: radial-gradient(circle at 80% 90%, #cc4600, #dc6527 55%, #cd7546 70%, #ffccb2); background-color: #dc4c1c; }
+#wxHead { padding-bottom: .3vh; gap: .1vh; }
+#wxCond { font-size: 2.8vh; color: #003399; }
+#wxTemp { font-weight: 400; font-size: 8vh; letter-spacing: -.04em; } #wxTemp .u { font-size: 3.4vh; } #wxIcon { width: 8.5vh; height: 8.5vh; } #wxFeels { border-left-color: #aca899; font-size: 2.5vh; line-height: 1.25; } #wxHL { font-size: 3vh; } #wxHL b { font-size: 1.9vh; }
+#wxSum { padding-bottom: .6vh; } #wxSumText { font-weight: 400; font-size: 2.6vh; } #wxGear { margin-top: .4vh; }
+.gear { color: #111; border: 1px solid #003c74; border-radius: .5vh; background: linear-gradient(#fff, #ecebe5 86%, #d8d0c4); padding: .1vh 1.6vw .1vh 1.2vw; } .gear span { text-transform: none; font-weight: 400; font-size: 1.7vh; letter-spacing: 0; } .gear svg { width: 2.9vh; height: 2.9vh; }
+#wxSky { gap: .7vh 2vw; }
+.skycard { background: linear-gradient(90deg, #fff, #c6d3f7); border: 1px solid #fff; border-radius: .8vh .8vh 0 0; box-shadow: 2px 2px 5px rgba(0,0,0,.35); color: #0c327d; padding: .3vh 2.2vw; }
+.skycard.suncard { background: #ffffe1; border: 1px solid #111; border-radius: .9vh; color: #111; padding: .3vh 3vw; }
+.skycard .sk { text-transform: none; letter-spacing: 0; opacity: 1; color: #215dc6; font-size: 1.6vh; } .suncard .sk { font-size: 1.5vh; }
+#wxAur .sv { font-size: 2.9vh; }
+#wxHours, #wxDays { background: #fff; padding-bottom: .1vh; } .hr .hn { text-transform: none; letter-spacing: 0; opacity: 1; font-weight: 700; } .hr svg { width: 3.4vh; height: 3.4vh; } .day svg { width: 3.6vh; height: 3.6vh; }
+.hr .ht { line-height: 1.1; } .day .dh, .day .dl { line-height: 1.1; } .day .dn { font-size: 1.9vh; } .day .dn i { opacity: .8; }
+#frame { border-width: 30px; } body.live #footer { background: linear-gradient(#ff9a86, #e8371f 9%, #d8210f 40%, #e63a22 90%, #a81406); text-shadow: 2px 2px 2px rgba(60,0,0,.7); letter-spacing: .06em; }
+#bigmsg { width: auto; max-width: 94%; color: #111; background: #ece9d8; border: 5px solid #d8210f; border-radius: 12px 12px 0 0; box-shadow: 4px 6px 12px rgba(0,0,0,.5); letter-spacing: 0; padding: .25em .2em; font-size: 9vh; } #idle { color: #fff; text-shadow: 1px 2px 3px rgba(0,0,0,.6); }

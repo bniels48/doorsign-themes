@@ -1,0 +1,380 @@
+{
+ "format": 1,
+ "name": "Door Sign Themes",
+ "themes": [
+  {
+   "id": "aero-seven",
+   "name": "Aero Seven",
+   "author": "bniels48",
+   "version": "1.0",
+   "description": "Frosted glass window frames, soft blue light rays and a see-through taskbar. In the spirit of Windows 7.",
+   "options": {
+    "wallpaper": false,
+    "icons": "glossy"
+   },
+   "files": [
+    {
+     "name": "preview.png",
+     "sha256": "98da88016c40a7305e0f466590e909172eb1f1e1f4257cb4a7c179b63c1cbeba"
+    },
+    {
+     "name": "selawik-300.woff2",
+     "sha256": "d17612eea26e3b4dcfee931c2177a841f9205b11df412333f4ea755a7371a513"
+    },
+    {
+     "name": "selawik-400.woff2",
+     "sha256": "960eac747212def1b2a5c60a0d9f87a9ded6d73ba5245e72ed6761e037f0c1ad"
+    },
+    {
+     "name": "selawik-600.woff2",
+     "sha256": "6780ba7b84fe755a9219559faf9ac1020fc3faf939ad122fc4ee0c420757c530"
+    },
+    {
+     "name": "theme.css",
+     "sha256": "eb6cb3ab80fcf526721823b7216b230731d069b5e0127ea28281c3de5de8d9cb"
+    },
+    {
+     "name": "theme.json",
+     "sha256": "6164464d77e1a68a258e1f5254238484a3b2c8dcceef7be5b4762d3b8896cf92"
+    }
+   ]
+  },
+  {
+   "id": "blades",
+   "name": "Blades",
+   "author": "bniels48",
+   "version": "1.0",
+   "description": "Curved console blades stacked at the edges around a silver panel with a green glow. In the spirit of the original Xbox 360 dashboard.",
+   "options": {
+    "wallpaper": false,
+    "icons": "glossy"
+   },
+   "files": [
+    {
+     "name": "open-sans-300.woff2",
+     "sha256": "2682c1cb59929c4e3a157cb1ea055ae0fdfbfaec7d18fc295d8bbc53a3c7bdab"
+    },
+    {
+     "name": "open-sans-400.woff2",
+     "sha256": "34c7d35d832bd27f7ee98a3b11fb9131eba25fdf509c93b97f22137e346787b6"
+    },
+    {
+     "name": "open-sans-600.woff2",
+     "sha256": "27c53507aa72df0922ea819f083e776560c35c4f692be764912853815bc7647b"
+    },
+    {
+     "name": "open-sans-700.woff2",
+     "sha256": "edee178e64a7374e3e2e4d4a35a21b4d598dffa038b5ae5ac19e793348f233c7"
+    },
+    {
+     "name": "preview.png",
+     "sha256": "3d1ceb047c74fa94cc50f1ed63c4424d81ea67ca36eddb0672cd900e1b07a251"
+    },
+    {
+     "name": "theme.css",
+     "sha256": "a2c788497ef2a7d02e1fdd932c31885fd751527602c181981b2136a20c2d077a"
+    },
+    {
+     "name": "theme.json",
+     "sha256": "c768254e77578edac413d506bde958bdc468f56e9fcd1ab767f0dfd24c20206f"
+    }
+   ]
+  },
+  {
+   "id": "bliss-desktop",
+   "name": "Rolling Hills",
+   "author": "bniels48",
+   "version": "1.0",
+   "description": "Blue title bars, cream windows and a green button on the taskbar, over a hill on a sunny day. In the spirit of Windows XP.",
+   "options": {
+    "wallpaper": false,
+    "icons": "glossy"
+   },
+   "files": [
+    {
+     "name": "preview.png",
+     "sha256": "c97d657d9a4730848e0f76b549d258795451c48916909b0c690f2a161632875f"
+    },
+    {
+     "name": "theme.css",
+     "sha256": "d6ebf1a3643ec850c9eb1259183e95a716b6379af4121672c72d60676adbeb24"
+    },
+    {
+     "name": "theme.json",
+     "sha256": "3d3fe88a73e69601f521011edcbd53ce9965a655b50e82a9709112947720ef2d"
+    }
+   ]
+  },
+  {
+   "id": "glass-27",
+   "name": "Glass 27",
+   "author": "bniels48",
+   "version": "1.0",
+   "description": "Floating panes of tinted glass with bright edges over a colorful sky. In the spirit of iOS 27.",
+   "options": {
+    "wallpaper": true,
+    "icons": "flat"
+   },
+   "files": [
+    {
+     "name": "inter-300.woff2",
+     "sha256": "d106c871c4e4c44aa63b6ee4aae97df21f5efb60f44baab74da0b1c721000eb6"
+    },
+    {
+     "name": "inter-400.woff2",
+     "sha256": "08cda4409b33df8ec06d085f3fba5631df7721043a255907dfbd26de967c59e2"
+    },
+    {
+     "name": "inter-500.woff2",
+     "sha256": "d7e8778c4f1ea16acf0f62abee75800334b2e7aaffbc0f0a4f8110ecbf8dbf9f"
+    },
+    {
+     "name": "inter-600.woff2",
+     "sha256": "feee3c632557d09f868113a4f8bad0c06255e6c9d0fd9294e8e07635f0d891c6"
+    },
+    {
+     "name": "inter-700.woff2",
+     "sha256": "52af81b8b4b053f3d412158c5d72ea148a654d3963d44196546112f074c92840"
+    },
+    {
+     "name": "preview.png",
+     "sha256": "f72267ac4d43d48c7b2d952a4daf80dfb651a205d20a4804507ab8fc47716712"
+    },
+    {
+     "name": "theme.css",
+     "sha256": "df977443a40ecfaa11755571465e99988e987e8e551587a758012103ee9c7177"
+    },
+    {
+     "name": "theme.json",
+     "sha256": "d24c14b693fc52ec22c383ba71918985ba80a64a826ddd96d3378890f34ad48a"
+    }
+   ]
+  },
+  {
+   "id": "material-you",
+   "name": "Tonal",
+   "author": "bniels48",
+   "version": "1.0",
+   "description": "Soft tonal shapes that take their color from the weather, with bold rounded type. In the spirit of Material Design.",
+   "options": {
+    "wallpaper": false,
+    "icons": "flat"
+   },
+   "files": [
+    {
+     "name": "preview.png",
+     "sha256": "0cd85acab7b0f537f15052549a4dd814d13ec4235c30612526291c2545256ab0"
+    },
+    {
+     "name": "roboto-400.woff2",
+     "sha256": "ba5cc167bf9f30deb3f10f15d9290dc4c6f3e9036047b3b9951d9d215a7785f3"
+    },
+    {
+     "name": "roboto-500.woff2",
+     "sha256": "884c88b9d24110835db682273aa2c84da06d57131908c5ee0f90e095846750e7"
+    },
+    {
+     "name": "roboto-700.woff2",
+     "sha256": "9f1ef6823cd79c7dfe36166ae08adc3d37bf85ed0736cdc7bedf9373d600761f"
+    },
+    {
+     "name": "theme.css",
+     "sha256": "2d7cfd777da32a4caa1692f46ee7c33d4149cb7f5695480c70b486412a770a76"
+    },
+    {
+     "name": "theme.json",
+     "sha256": "023d3369168bed55f01b274406af0b8da54eac7edef2e721026ac30e8a3225c0"
+    }
+   ]
+  },
+  {
+   "id": "metro-player",
+   "name": "Metro Player",
+   "author": "bniels48",
+   "version": "1.0",
+   "description": "Oversized lowercase type and flat color tiles on black, like a pocket music player from 2009. In the spirit of Zune and Metro.",
+   "options": {
+    "wallpaper": false,
+    "icons": "line"
+   },
+   "files": [
+    {
+     "name": "preview.png",
+     "sha256": "6540ba84e2ee04fbbb59e8cf72aabbbe90510ba17a34742638f2b2ae82b44044"
+    },
+    {
+     "name": "selawik-300.woff2",
+     "sha256": "d17612eea26e3b4dcfee931c2177a841f9205b11df412333f4ea755a7371a513"
+    },
+    {
+     "name": "selawik-400.woff2",
+     "sha256": "960eac747212def1b2a5c60a0d9f87a9ded6d73ba5245e72ed6761e037f0c1ad"
+    },
+    {
+     "name": "selawik-600.woff2",
+     "sha256": "6780ba7b84fe755a9219559faf9ac1020fc3faf939ad122fc4ee0c420757c530"
+    },
+    {
+     "name": "theme.css",
+     "sha256": "8d6d8a0f1596d19a584692a695d8c5e69edcf0942ce7804057e0f04edeaeee4a"
+    },
+    {
+     "name": "theme.json",
+     "sha256": "5bb37f9498e954256618c03a9f242d7557824edcfee7405ecbe14110fcb7002a"
+    }
+   ]
+  },
+  {
+   "id": "minimal",
+   "name": "Ultra Minimal",
+   "author": "bniels48",
+   "version": "1.0",
+   "description": "Black, white and nothing else. Just the temperature, the day ahead and the week.",
+   "options": {
+    "wallpaper": false,
+    "icons": "line"
+   },
+   "files": [
+    {
+     "name": "inter-200.woff2",
+     "sha256": "020333bb8e6a2d58cb0ee5f5c2857cba7dc23c7721da14574e52c01d1815852e"
+    },
+    {
+     "name": "inter-300.woff2",
+     "sha256": "d106c871c4e4c44aa63b6ee4aae97df21f5efb60f44baab74da0b1c721000eb6"
+    },
+    {
+     "name": "inter-400.woff2",
+     "sha256": "08cda4409b33df8ec06d085f3fba5631df7721043a255907dfbd26de967c59e2"
+    },
+    {
+     "name": "preview.png",
+     "sha256": "6152c90db8485444dbb2498f6663a8c6bfec23456a70720e2e839c3775afaafb"
+    },
+    {
+     "name": "theme.css",
+     "sha256": "96702302c16304820bdc1a7cf89d56681e262a41ba0f88651bc05b538b0f5a04"
+    },
+    {
+     "name": "theme.json",
+     "sha256": "1ee507c8829e32794134227cc47a43eec0036bb138cbbd2575cb356e7460d245"
+    }
+   ]
+  },
+  {
+   "id": "one-9",
+   "name": "One 9",
+   "author": "bniels48",
+   "version": "1.0",
+   "description": "Bright, roomy cards with squarer corners on a soft gradient, going dark on clear nights. In the spirit of One UI 9.",
+   "options": {
+    "wallpaper": false,
+    "icons": "flat"
+   },
+   "files": [
+    {
+     "name": "nunito-sans-300.woff2",
+     "sha256": "3755dbdef0e3a4aca7ab1c92e59f4bb8584c1ba663a975366d77f39efacd9860"
+    },
+    {
+     "name": "nunito-sans-400.woff2",
+     "sha256": "0faad657990db8c6c510d937455450da0897c323a286524a12309a837ccd3114"
+    },
+    {
+     "name": "nunito-sans-600.woff2",
+     "sha256": "14bc89b305cec0f4a1ded10c4decbb2547d2717042cc58f7f789f6e2c0bac316"
+    },
+    {
+     "name": "nunito-sans-700.woff2",
+     "sha256": "7ee720be1a99518ece91ef756a8d49faffcfa69d9b71f8c33f750766f2996b92"
+    },
+    {
+     "name": "preview.png",
+     "sha256": "56c0e5939235832834d019d0456629ce48bbf03e85f64b4477ad305fa6594e58"
+    },
+    {
+     "name": "theme.css",
+     "sha256": "e0f071ef7f300a44579aa101635ed336d384d24c5dd9038158f099d298d00c7c"
+    },
+    {
+     "name": "theme.json",
+     "sha256": "4baf21f77b5dab133df61368fcac9c4f3e0d8002f43d237f08436bb3ca74cfbb"
+    }
+   ]
+  },
+  {
+   "id": "skeuo-6",
+   "name": "Skeuo 6",
+   "author": "bniels48",
+   "version": "1.0",
+   "description": "Early-2010s phone realism: dark linen, glossy bars, a legal pad, stitched leather and grouped tables. In the spirit of iOS 6.",
+   "options": {
+    "wallpaper": false,
+    "icons": "glossy"
+   },
+   "files": [
+    {
+     "name": "arimo-400.woff2",
+     "sha256": "def78d375e531acc7bd733c6309bcaeba2c2aa53ffbfcf3faadd86b38515685c"
+    },
+    {
+     "name": "arimo-700.woff2",
+     "sha256": "2f28ec0956004544016b08d39968de0b1002182cab11db7fcfa70f0f6490fc6f"
+    },
+    {
+     "name": "preview.png",
+     "sha256": "88acb59f2a014a7cf3a53fd22b0f3eb027057ce4507b1873b045651267491578"
+    },
+    {
+     "name": "theme.css",
+     "sha256": "9119fc8a02151be6eb99d6d0eb913daf48bf183966a7e1b4906938635309b418"
+    },
+    {
+     "name": "theme.json",
+     "sha256": "de571ea6c3090ee18f98062f04339579f84328ec621efa65144aacd04b36c807"
+    }
+   ]
+  },
+  {
+   "id": "wiz",
+   "name": "Wiz",
+   "author": "bniels48",
+   "version": "1.0",
+   "description": "Glossy icon tiles, water ripples and glowing cyan lines, like a big-screen phone from 2012. In the spirit of TouchWiz.",
+   "options": {
+    "wallpaper": false,
+    "icons": "glossy"
+   },
+   "files": [
+    {
+     "name": "preview.png",
+     "sha256": "90cba9a9c1a66fd2733d5fc97f4762fc95fb0963d12c2df4fac434fe78b20687"
+    },
+    {
+     "name": "roboto-300.woff2",
+     "sha256": "d1b87e50696c4211367da345e35b708f82146aa57db1bea9d9736fd2f0d6e28a"
+    },
+    {
+     "name": "roboto-400.woff2",
+     "sha256": "ba5cc167bf9f30deb3f10f15d9290dc4c6f3e9036047b3b9951d9d215a7785f3"
+    },
+    {
+     "name": "roboto-500.woff2",
+     "sha256": "884c88b9d24110835db682273aa2c84da06d57131908c5ee0f90e095846750e7"
+    },
+    {
+     "name": "roboto-700.woff2",
+     "sha256": "9f1ef6823cd79c7dfe36166ae08adc3d37bf85ed0736cdc7bedf9373d600761f"
+    },
+    {
+     "name": "theme.css",
+     "sha256": "7505bc47ee9cc8d899bed98fe4b3f1d94d718c7f80c5e21b6e8696c119f005fe"
+    },
+    {
+     "name": "theme.json",
+     "sha256": "73908b91efb3dfba1cd11c9593d9836250b8b87348fc066fcf930161603c8081"
+    }
+   ]
+  }
+ ]
+}

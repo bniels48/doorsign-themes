@@ -1,0 +1,11 @@
+{
+  "id": "aero-seven",
+  "name": "Aero Seven",
+  "author": "bniels48",
+  "version": "1.0",
+  "description": "Frosted glass window frames, soft blue light rays and a see-through taskbar. In the spirit of Windows 7.",
+  "options": {
+    "wallpaper": false,
+    "icons": "glossy"
+  }
+}

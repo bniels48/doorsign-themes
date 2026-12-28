@@ -1,0 +1,39 @@
+/* Glass 27, a theme for netbook-onair-sign */
+@font-face { font-family: "T-inter"; font-weight: 300; src: url("inter-300.woff2") format("woff2"); }
+@font-face { font-family: "T-inter"; font-weight: 400; src: url("inter-400.woff2") format("woff2"); }
+@font-face { font-family: "T-inter"; font-weight: 500; src: url("inter-500.woff2") format("woff2"); }
+@font-face { font-family: "T-inter"; font-weight: 600; src: url("inter-600.woff2") format("woff2"); }
+@font-face { font-family: "T-inter"; font-weight: 700; src: url("inter-700.woff2") format("woff2"); }
+body { font-family: "T-inter", system-ui, sans-serif; }
+:root { --red: #ff2d46; --red-dim: #8f1022; --idle: #1a1c26; --pop: #c6ecff; --up: #b8ffcb; --down: #ffe39b; }
+#wx { --wx1: #1c6fe0; --wx2: #7fd3ff; --glow1: rgba(255,214,130,.85); --glow2: rgba(178,120,255,.55); --glow3: rgba(70,240,220,.45); padding: 1.8vh 4vw 2vh; }
+#wx, #wx[class] { background: radial-gradient(60% 32% at 92% 6%, var(--glow1), transparent), radial-gradient(75% 38% at 0% 46%, var(--glow2), transparent), radial-gradient(80% 36% at 100% 82%, var(--glow3), transparent), linear-gradient(var(--wx1), var(--wx2)); }
+#wx.t-clear-night { --wx1: #070a24; --wx2: #2b2f86; --glow1: rgba(150,170,255,.4); --glow2: rgba(140,70,220,.55); --glow3: rgba(20,190,170,.45); }
+#wx.t-cloud { --wx1: #4a5d7c; --wx2: #8fa8c8; --glow1: rgba(255,255,255,.4); --glow2: rgba(120,130,220,.45); --glow3: rgba(120,220,230,.35); }
+#wx.t-rain, #wx.t-sleet { --wx1: #17294a; --wx2: #44719f; --glow1: rgba(130,180,255,.4); --glow2: rgba(70,90,220,.5); --glow3: rgba(60,220,220,.35); }
+#wx.t-snow { --wx1: #4b74a8; --wx2: #a9cdec; --glow1: rgba(255,255,255,.6); --glow2: rgba(150,150,255,.45); --glow3: rgba(150,240,255,.5); }
+#wx.t-storm { --wx1: #120d2c; --wx2: #463a78; --glow1: rgba(255,220,120,.3); --glow2: rgba(150,60,220,.5); --glow3: rgba(40,110,220,.45); }
+#wx.t-fog { --wx1: #5e6b7b; --wx2: #a3b0bd; --glow1: rgba(255,255,255,.5); --glow2: rgba(150,160,200,.4); --glow3: rgba(190,220,230,.45); }
+#wx.t-dawn { --wx1: #4456b0; --wx2: #ffb18a; --glow1: rgba(255,200,120,.7); --glow2: rgba(230,110,190,.5); }
+#wx.t-dusk { --wx1: #2a2f80; --wx2: #ff9068; --glow1: rgba(255,120,150,.6); --glow2: rgba(150,80,220,.5); }
+#wxTop { font-weight: 500; }
+#wxHead, #wxSum, .skycard, #wxHours, #wxDays {
+  background: linear-gradient(155deg, rgba(255,255,255,.34), rgba(255,255,255,.10) 32%, rgba(255,255,255,.05) 62%, rgba(255,255,255,.22)), rgba(16,32,74,.30);
+  border: 1px solid rgba(255,255,255,.42); border-right-color: rgba(255,255,255,.2); border-left-color: rgba(255,255,255,.28);
+  box-shadow: inset 0 1.5px 1px rgba(255,255,255,.75), inset 0 -1.5px 1px rgba(255,255,255,.38), inset 0 0 14px rgba(255,255,255,.14), 0 7px 18px rgba(8,18,50,.24); }
+#wxHead { border-radius: 4.2vh; padding: 1.3vh 4.5vw 1.4vh; }
+#wxSum { border-radius: 4.2vh; padding: 1.2vh 5vw 1.4vh; }
+#wxHours, #wxDays { border-radius: 3.6vh; padding: 1.1vh 2vw; }
+.skycard { border-radius: 3.4vh; padding: .8vh 3.6vw; } .skycard.suncard { border-radius: 5vh; padding: .8vh 5vw; }
+#wxTemp { font-weight: 300; } #wxFeels { border-left-color: rgba(255,255,255,.4); }
+#wxCond { font-weight: 600; } #wxSumText { font-weight: 500; }
+.skycard .sk { letter-spacing: .04em; font-weight: 600; text-transform: none; opacity: .8; }
+.gear { background: rgba(255,255,255,.24); border: 1px solid rgba(255,255,255,.5); box-shadow: inset 0 1px 0 rgba(255,255,255,.6); border-radius: 3vh; padding: .3vh 2.4vw .3vh 1.6vw; }
+.gear span { text-transform: none; letter-spacing: 0; font-size: 1.8vh; font-weight: 600; }
+.hr .hn { text-transform: none; font-weight: 600; letter-spacing: 0; }
+#stage { background: radial-gradient(70% 50% at 100% 0, rgba(255,70,110,.4), transparent), radial-gradient(70% 50% at 0 100%, rgba(120,50,220,.45), transparent), #0b0c16; }
+#frame { background: #0b0c16; border-width: 40px; }
+#footer { font-weight: 700; letter-spacing: .02em; text-transform: none; }
+body.live #footer { margin: 12px; border-radius: 60px; background: linear-gradient(160deg, rgba(255,255,255,.45), transparent 40%, rgba(255,255,255,.2)), var(--red); box-shadow: inset 0 2px 1px rgba(255,255,255,.7), inset 0 -2px 1px rgba(255,255,255,.35); }
+#bigmsg { font-weight: 700; letter-spacing: -.02em; text-transform: none; }
+#idle { color: #cfd6ee; }
