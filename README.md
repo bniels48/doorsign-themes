@@ -8,11 +8,13 @@ Theme pack for [netbook-onair-sign](https://github.com/bniels48/netbook-onair-si
 <td width="20%"><img src="themes/bliss-desktop/preview.png" width="160" alt="Rolling Hills"><br><b>Rolling Hills</b></td>
 <td width="20%"><img src="themes/glass-27/preview.png" width="160" alt="Glass 27"><br><b>Glass 27</b></td>
 <td width="20%"><img src="themes/material-you/preview.png" width="160" alt="Tonal"><br><b>Tonal</b></td></tr><tr>
+<td width="20%"><img src="themes/material-you-dark/preview.png" width="160" alt="Tonal Dark"><br><b>Tonal Dark</b></td>
 <td width="20%"><img src="themes/metro-player/preview.png" width="160" alt="Metro Player"><br><b>Metro Player</b></td>
 <td width="20%"><img src="themes/minimal/preview.png" width="160" alt="Ultra Minimal"><br><b>Ultra Minimal</b></td>
 <td width="20%"><img src="themes/minimal-max/preview.png" width="160" alt="Minimal Max"><br><b>Minimal Max</b></td>
-<td width="20%"><img src="themes/one-9/preview.png" width="160" alt="One 9"><br><b>One 9</b></td>
-<td width="20%"><img src="themes/skeuo-6/preview.png" width="160" alt="Skeuo 6"><br><b>Skeuo 6</b></td></tr><tr>
+<td width="20%"><img src="themes/one-9/preview.png" width="160" alt="One 9"><br><b>One 9</b></td></tr><tr>
+<td width="20%"><img src="themes/one-9-dark/preview.png" width="160" alt="One 9 Dark"><br><b>One 9 Dark</b></td>
+<td width="20%"><img src="themes/skeuo-6/preview.png" width="160" alt="Skeuo 6"><br><b>Skeuo 6</b></td>
 <td width="20%"><img src="themes/wiz/preview.png" width="160" alt="Wiz"><br><b>Wiz</b></td>
 </tr></table>
 
@@ -21,10 +23,12 @@ Theme pack for [netbook-onair-sign](https://github.com/bniels48/netbook-onair-si
 - **Rolling Hills** (`bliss-desktop`): Blue title bars, cream windows and a green button on the taskbar, over a hill on a sunny day. In the spirit of Windows XP.
 - **Glass 27** (`glass-27`): Floating panes of tinted glass with bright edges over a colorful sky. In the spirit of iOS 27.
 - **Tonal** (`material-you`): Soft tonal shapes that take their color from the weather, with bold rounded type. In the spirit of Material Design.
+- **Tonal Dark** (`material-you-dark`): Tonal's dark mode, still taking its color from the weather. In the spirit of Material Design.
 - **Metro Player** (`metro-player`): Oversized lowercase type and flat color tiles on black, like a pocket music player from 2009. In the spirit of Zune and Metro.
 - **Ultra Minimal** (`minimal`): Black, white and nothing else. Just the temperature, the day ahead and the week.
 - **Minimal Max** (`minimal-max`): The same black, white and nothing else, with everything the sign knows: hours, sun, moon, northern lights and what to wear.
 - **One 9** (`one-9`): Bright, roomy cards with squarer corners on a soft gradient, going dark on clear nights. In the spirit of One UI 9.
+- **One 9 Dark** (`one-9-dark`): One 9 with the lights off, day and night: charcoal cards over deep blue. In the spirit of One UI 9 dark mode.
 - **Skeuo 6** (`skeuo-6`): Early-2010s phone realism: dark linen, glossy bars, a legal pad, stitched leather and grouped tables. In the spirit of iOS 6.
 - **Wiz** (`wiz`): Glossy icon tiles, water ripples and glowing cyan lines, like a big-screen phone from 2012. In the spirit of TouchWiz.
 

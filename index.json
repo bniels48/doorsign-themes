@@ -188,6 +188,43 @@
    ]
   },
   {
+   "id": "material-you-dark",
+   "name": "Tonal Dark",
+   "author": "bniels48",
+   "version": "1.0",
+   "description": "Tonal's dark mode, still taking its color from the weather. In the spirit of Material Design.",
+   "options": {
+    "wallpaper": false,
+    "icons": "flat"
+   },
+   "files": [
+    {
+     "name": "preview.png",
+     "sha256": "121a8504e504ea7c65f574523084c2399a8cec6993cf0fe7e607ea11e6966f25"
+    },
+    {
+     "name": "roboto-400.woff2",
+     "sha256": "ba5cc167bf9f30deb3f10f15d9290dc4c6f3e9036047b3b9951d9d215a7785f3"
+    },
+    {
+     "name": "roboto-500.woff2",
+     "sha256": "884c88b9d24110835db682273aa2c84da06d57131908c5ee0f90e095846750e7"
+    },
+    {
+     "name": "roboto-700.woff2",
+     "sha256": "9f1ef6823cd79c7dfe36166ae08adc3d37bf85ed0736cdc7bedf9373d600761f"
+    },
+    {
+     "name": "theme.css",
+     "sha256": "3ce68666169ad7071520d03690c11dcbaacab35903e26b0ac8031422a7f30c3d"
+    },
+    {
+     "name": "theme.json",
+     "sha256": "fb1c1b1b618f0bfbd0b3468b4d6a80078fce847376295fe608ab412cdc3f4032"
+    }
+   ]
+  },
+  {
    "id": "metro-player",
    "name": "Metro Player",
    "author": "bniels48",
@@ -336,6 +373,47 @@
     {
      "name": "theme.json",
      "sha256": "4baf21f77b5dab133df61368fcac9c4f3e0d8002f43d237f08436bb3ca74cfbb"
+    }
+   ]
+  },
+  {
+   "id": "one-9-dark",
+   "name": "One 9 Dark",
+   "author": "bniels48",
+   "version": "1.0",
+   "description": "One 9 with the lights off, day and night: charcoal cards over deep blue. In the spirit of One UI 9 dark mode.",
+   "options": {
+    "wallpaper": false,
+    "icons": "flat"
+   },
+   "files": [
+    {
+     "name": "nunito-sans-300.woff2",
+     "sha256": "3755dbdef0e3a4aca7ab1c92e59f4bb8584c1ba663a975366d77f39efacd9860"
+    },
+    {
+     "name": "nunito-sans-400.woff2",
+     "sha256": "0faad657990db8c6c510d937455450da0897c323a286524a12309a837ccd3114"
+    },
+    {
+     "name": "nunito-sans-600.woff2",
+     "sha256": "14bc89b305cec0f4a1ded10c4decbb2547d2717042cc58f7f789f6e2c0bac316"
+    },
+    {
+     "name": "nunito-sans-700.woff2",
+     "sha256": "7ee720be1a99518ece91ef756a8d49faffcfa69d9b71f8c33f750766f2996b92"
+    },
+    {
+     "name": "preview.png",
+     "sha256": "f532d5030826622fbc30d30ee11328c04de3ccc8cfdc4c91708fe04a5d397cc8"
+    },
+    {
+     "name": "theme.css",
+     "sha256": "1d14522df16e9bc81c333c9bf964f49f13003c7e510beff3ce223132985734ee"
+    },
+    {
+     "name": "theme.json",
+     "sha256": "ab90fe62cb5643c7e185b5026df2826740af9ecd9f1e1c72c6fcdc7e9799a0c2"
     }
    ]
   },

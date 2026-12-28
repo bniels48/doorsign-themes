@@ -1,0 +1,38 @@
+/* Tonal Dark, a theme for netbook-onair-sign */
+@font-face { font-family: "T-roboto"; font-weight: 400; src: url("roboto-400.woff2") format("woff2"); }
+@font-face { font-family: "T-roboto"; font-weight: 500; src: url("roboto-500.woff2") format("woff2"); }
+@font-face { font-family: "T-roboto"; font-weight: 700; src: url("roboto-700.woff2") format("woff2"); }
+body { font-family: "T-roboto", sans-serif; }
+:root { --red: #ba1a1a; --red-dim: #6d0a0a; --idle: #d3e2ff; }
+#wx { --bg: #f8f9ff; --p: #2b5ea7; --pc: #d5e3ff; --sc: #dbe2f3; --tc: #ffd9a8; --s: #e9edf8; --on: #101c2e; --soft: #44536a;
+  --aur-r: #ba1a1a; --aur-y: #7a5900; --aur-g: #1d6b32; --pop: #1b5fb8; --up: #1d6b32; --down: #8a4b00; --ic-cloud: #9fb2cf; --ic-wet: #8ca2c3; --ic-dark: #6e819f; --ic-snow: #4d8fe0; --ic-rain: #2478d8; --ic-sun: #f5a300; --ic-bolt: #e39300; --ic-moon: #e8c96a; --ic-moonbase: #44536a; --ic-ink: #44536a; --ic-gust: #2b5ea7; --ic-hot: #ba1a1a; }
+#wx.t-cloud, #wx.t-fog { --bg: #f6faf9; --p: #2f6568; --pc: #cbe8ea; --sc: #d8e4e5; --tc: #e2dff9; --s: #e6eded; --on: #0c1f20; --soft: #405254; }
+#wx.t-rain, #wx.t-sleet { --bg: #f4faff; --p: #00658c; --pc: #c4e7ff; --sc: #d2e5f3; --tc: #e6deff; --s: #e2edf5; --on: #001e2c; --soft: #3b4f5c; }
+#wx.t-snow { --bg: #f9f9ff; --p: #4b5c92; --pc: #dce1ff; --sc: #dfe2f1; --tc: #cdeaf5; --s: #eaecf7; --on: #111a37; --soft: #474d64; }
+#wx.t-dawn, #wx.t-dusk { --bg: #fff8f6; --p: #96482f; --pc: #ffdbd0; --sc: #f7ddd5; --tc: #f3e2a7; --s: #fbeae5; --on: #35100a; --soft: #6a4a41; }
+#wx.t-clear-night, #wx.t-storm { --bg: #11131c; --p: #bac3ff; --pc: #38437e; --sc: #2c3150; --tc: #5a3d5b; --s: #1e212d; --on: #e8e9f8; --soft: #b9bdd4; --aur-r: #ffb4ab; --aur-y: #f5d060; --aur-g: #8fdc9c; --pop: #a5c8ff; --up: #8fdc9c; --down: #ffc27d; --ic-cloud: #c6cde6; --ic-wet: #aab4d2; --ic-ink: #d5d9f0; --ic-gust: #bac3ff; --ic-hot: #ffb4ab; }
+#wx, #wx[class] { background: var(--bg); color: var(--on); padding: 1.8vh 4vw 1.8vh; gap: 1vh; }
+#wxTop { text-shadow: none; font-weight: 500; color: var(--soft); } #wxPlace { font-weight: 500; font-size: 3vh; color: var(--on); letter-spacing: 0; }
+#wxHead { background: var(--pc); border-radius: 4.6vh 4.6vh 1.2vh 1.2vh; padding: 1.4vh 5vw 1.2vh; }
+#wxCond { text-align: left; color: var(--p); font-weight: 700; font-size: 3.4vh; } #wxTemp { font-weight: 500; font-size: 10vh; letter-spacing: -.05em; } #wxTemp .u { display: none; }
+#wxIcon { order: 2; width: 9vh; height: 9vh; background: var(--bg); border-radius: 50%; padding: 1vh; } #wxFeels { order: 3; border: 0; padding-left: 1vw; } #wxFeels b { font-weight: 700; } #wxFeels .sm { color: var(--soft); opacity: 1; }
+#wxHL { justify-content: flex-start; gap: 5vw; font-size: 3.2vh; font-weight: 700; } #wxHL b { font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--soft); opacity: 1; }
+#wxSum { background: var(--sc); border-radius: 1.2vh 1.2vh 4.6vh 4.6vh; padding: 1.2vh 5vw 1.5vh; text-align: left; margin-top: -.5vh; } #wxSumText { font-weight: 500; font-size: 2.8vh; }
+#wxGear { justify-content: flex-start; } .gear { background: none; border: 2px solid var(--p); border-radius: 1.3vh; } .gear span { text-transform: none; letter-spacing: 0; font-weight: 500; font-size: 1.8vh; }
+#wxSky { gap: 1vh 2.4vw; } .skycard { background: var(--s); border-radius: 3vh; padding: .8vh 3.4vw; } .skycard.suncard { background: var(--tc); border-radius: 5vh; padding: .7vh 5vw; }
+.skycard .sk { text-transform: none; letter-spacing: 0; font-weight: 500; opacity: 1; color: var(--soft); font-size: 1.8vh; } .suncard .sk { font-size: 1.7vh; } .skycard .sv { font-weight: 700; } .skycard .ss { opacity: 1; }
+#wxHours, #wxDays { background: var(--s); border-radius: 3vh; padding: 1vh 1vw; } .hr .hn { text-transform: none; letter-spacing: 0; font-weight: 500; opacity: 1; color: var(--soft); } .day .dn { font-weight: 700; } .day .dl { opacity: .8; }
+.hr:first-child { background: var(--pc); border-radius: 2.4vh; }
+#frame { background: #fff8f7; border-width: 34px; } #stage { background: #fff8f7; } #idle { color: #2b5ea7; } #bigmsg { color: #ba1a1a; font-weight: 700; text-transform: none; letter-spacing: -.03em; }
+#footer { font-weight: 700; text-transform: none; letter-spacing: 0; } body.live #footer { border-radius: 40px 40px 0 0; }
+
+/* ---------- dark ---------- */
+:root { --idle: #1e2a42; --red: #d3262b; --red-dim: #6d0a0a; }
+#wx, #wx[class] { --aur-r: #ffb4ab; --aur-y: #f5d060; --aur-g: #8fdc9c; --pop: #a5c8ff; --up: #8fdc9c; --down: #ffc27d; --ic-cloud: #c6cde6; --ic-wet: #aab4d2; --ic-dark: #8791b0; --ic-snow: #fff; --ic-rain: #7fbcff; --ic-ink: #d5d9f0; --ic-hot: #ffb4ab;
+  --bg: #101319; --p: #a9c7ff; --pc: #234476; --sc: #262f40; --tc: #5b421f; --s: #1c2029; --on: #e3e8f4; --soft: #b4bccb; --ic-gust: #a9c7ff; }
+#wx.t-cloud, #wx.t-fog { --bg: #0f1515; --p: #9fd0d3; --pc: #1f4c4f; --sc: #253334; --tc: #413f59; --s: #1a2222; --on: #dfe8e8; --soft: #b2c0c1; --ic-gust: #9fd0d3; }
+#wx.t-rain, #wx.t-sleet { --bg: #0c1418; --p: #86cfff; --pc: #0c4a68; --sc: #1f323e; --tc: #453f63; --s: #172127; --on: #dde9f1; --soft: #b0bfc9; --ic-gust: #86cfff; }
+#wx.t-snow { --bg: #111318; --p: #b9c6ff; --pc: #354578; --sc: #2c3144; --tc: #264b57; --s: #1d2029; --on: #e4e6f3; --soft: #b9bccc; --ic-gust: #b9c6ff; }
+#wx.t-dawn, #wx.t-dusk { --bg: #18110f; --p: #ffb59f; --pc: #75331d; --sc: #44302a; --tc: #4f461b; --s: #271d1a; --on: #f5e0da; --soft: #d3bcb5; --ic-gust: #ffb59f; }
+#wx.t-clear-night, #wx.t-storm { --bg: #11131c; --p: #bac3ff; --pc: #38437e; --sc: #2c3150; --tc: #5a3d5b; --s: #1e212d; --on: #e8e9f8; --soft: #b9bdd4; --ic-gust: #bac3ff; }
+#frame, #stage { background: #140c0c; } #idle { color: #a9c7ff; } #bigmsg { color: #ffb4ab; }

@@ -1,0 +1,45 @@
+/* One 9 Dark, a theme for netbook-onair-sign */
+@font-face { font-family: "T-nunito-sans"; font-weight: 300; src: url("nunito-sans-300.woff2") format("woff2"); }
+@font-face { font-family: "T-nunito-sans"; font-weight: 400; src: url("nunito-sans-400.woff2") format("woff2"); }
+@font-face { font-family: "T-nunito-sans"; font-weight: 600; src: url("nunito-sans-600.woff2") format("woff2"); }
+@font-face { font-family: "T-nunito-sans"; font-weight: 700; src: url("nunito-sans-700.woff2") format("woff2"); }
+body { font-family: "T-nunito-sans", sans-serif; }
+:root { --red: #f0303f; --red-dim: #8c1520; --idle: #dfe4f0; }
+#wx { --card: rgba(255,255,255,.80); --ink: #14171f; --soft: #5b6272; --accent: #2f6bff; color: var(--ink); padding: 1.6vh 4vw 1.6vh; gap: .8vh;
+  --aur-r: #d0263a; --aur-y: #9a6a00; --aur-g: #13804a; --pop: #2f6bff; --up: #13804a; --down: #b05a00;
+  --ic-ink: #56607a; --ic-gust: #2f6bff; --ic-cloud: #a9bbd6; --ic-wet: #93a7c6; --ic-dark: #74839f; --ic-snow: #7fb2ff; --ic-rain: #2f8dff; --ic-sun: #ffb01f; --ic-bolt: #f5a300; }
+#wx, #wx[class] { background: radial-gradient(70% 34% at 100% 0, #ffd9c9, transparent), radial-gradient(80% 44% at 0 30%, #c3d6ff, transparent), radial-gradient(90% 46% at 100% 100%, #cdefe6, transparent), #e6e9f8; }
+#wx.t-rain, #wx.t-sleet, #wx.t-cloud, #wx.t-fog { background: radial-gradient(80% 44% at 0 20%, #b9c9e6, transparent), radial-gradient(90% 46% at 100% 100%, #c8d6e4, transparent), #dde3ee; }
+#wx.t-dawn, #wx.t-dusk { background: radial-gradient(90% 40% at 100% 0, #ffc3a3, transparent), radial-gradient(80% 44% at 0 40%, #e3c6ff, transparent), #f4e3ea; }
+#wx.t-clear-night, #wx.t-storm { --card: rgba(38,43,60,.86); --ink: #f5f7ff; --soft: #aab2c8; --aur-r: #ff8b95; --aur-y: #ffd35c; --aur-g: #6fe3a4; --pop: #8fb6ff; --up: #7fe3a8; --down: #ffc37a;
+  --ic-ink: #d5dcf0; --ic-gust: #8fb6ff; --ic-cloud: #cdd8ee; --ic-wet: #b9c7e2; background: radial-gradient(80% 44% at 0 20%, #2c3a78, transparent), radial-gradient(90% 46% at 100% 100%, #17404a, transparent), #10131f; }
+#wxTop { text-shadow: none; padding: 0 1.5vw; font-weight: 600; color: var(--soft); }
+#wxPlace { font-size: 3.6vh; font-weight: 700; color: var(--ink); letter-spacing: -.01em; }
+#wxHead, #wxSum, .skycard, #wxHours, #wxDays { background: var(--card); border-radius: 1.9vh; box-shadow: 0 2px 8px rgba(40,60,120,.08); }
+#wxHead { padding: 1.2vh 4.5vw 1.2vh; }
+#wxCond { text-align: left; color: var(--accent); font-weight: 700; font-size: 3vh; }
+#wx.t-clear-night #wxCond, #wx.t-storm #wxCond { color: #8fb6ff; }
+#wxTemp { font-weight: 300; font-size: 10vh; } #wxHero { gap: 2.5vw; }
+#wxIcon { order: 2; } #wxFeels { order: 3; border-left-color: rgba(120,130,160,.35); }
+#wxFeels .sm { color: var(--soft); opacity: 1; }
+#wxHL { justify-content: flex-start; gap: 6vw; font-size: 3vh; }
+#wxHL b { text-transform: none; letter-spacing: 0; color: var(--soft); opacity: 1; font-weight: 600; }
+#wxSum { text-align: left; padding: 1.2vh 4.5vw; } #wxSumText { font-weight: 600; font-size: 2.8vh; }
+#wxGear { justify-content: flex-start; } .gear { background: rgba(80,120,255,.13); border-radius: 1.3vh; padding: .3vh 2.4vw .3vh 1.6vw; } .gear span { text-transform: none; font-size: 1.8vh; letter-spacing: 0; font-weight: 700; }
+.skycard .sk { text-transform: none; letter-spacing: 0; color: var(--soft); opacity: 1; font-weight: 600; font-size: 1.7vh; } .skycard .ss { color: var(--soft); opacity: 1; } .skycard .ss[class*="lv-"] { color: inherit; }
+.hr .hn { text-transform: none; color: var(--soft); letter-spacing: 0; opacity: 1; font-weight: 600; }
+#wxDays { padding: .8vh 1vw; } #wxHours { padding: .7vh 1vw; } .day .dh, .day .dl, .hr .ht { line-height: 1.12; } .day svg, .hr svg { width: 3.6vh; height: 3.6vh; }
+#frame { background: #f3f5fb; border-width: 34px; } #stage { background: #f3f5fb; } #idle { color: #3b4256; } #bigmsg { color: #b30f22; letter-spacing: -.02em; text-transform: none; font-weight: 700; }
+#footer { text-transform: none; letter-spacing: 0; font-weight: 700; } body.live #footer { margin: 12px; border-radius: 26px; }
+
+/* ---------- dark ---------- */
+:root { --idle: #1b2030; --red-dim: #7a0f1a; }
+#wx, #wx[class] { --card: rgba(38,43,60,.86); --ink: #f5f7ff; --soft: #aab2c8; --aur-r: #ff8b95; --aur-y: #ffd35c; --aur-g: #6fe3a4; --pop: #8fb6ff; --up: #7fe3a8; --down: #ffc37a;
+  --ic-ink: #d5dcf0; --ic-gust: #8fb6ff; --ic-cloud: #cdd8ee; --ic-wet: #b9c7e2; --ic-dark: #8f9dbb; --ic-snow: #fff; --ic-rain: #6fb4ff; --ic-hot: #ff7b84;
+  background: radial-gradient(70% 34% at 100% 0, #4a3050, transparent), radial-gradient(80% 44% at 0 30%, #253a7a, transparent), radial-gradient(90% 46% at 100% 100%, #164a4c, transparent), #0f121d; }
+#wx.t-rain, #wx.t-sleet, #wx.t-cloud, #wx.t-fog { background: radial-gradient(80% 44% at 0 20%, #2c3a58, transparent), radial-gradient(90% 46% at 100% 100%, #24384a, transparent), #0f121a; }
+#wx.t-snow { background: radial-gradient(80% 44% at 0 20%, #34507c, transparent), radial-gradient(90% 46% at 100% 100%, #2a4a66, transparent), #10141f; }
+#wx.t-dawn, #wx.t-dusk { background: radial-gradient(90% 40% at 100% 0, #7a3f35, transparent), radial-gradient(80% 44% at 0 40%, #4a2f6e, transparent), #14101a; }
+#wx.t-clear-night, #wx.t-storm { background: radial-gradient(80% 44% at 0 20%, #2c3a78, transparent), radial-gradient(90% 46% at 100% 100%, #17404a, transparent), #0c0f19; }
+#wx #wxCond { color: #8fb6ff; } .gear { background: rgba(120,160,255,.2); }
+#frame, #stage { background: #0f121d; } #idle { color: #cdd5ea; } #bigmsg { color: #ff6b78; }
