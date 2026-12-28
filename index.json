@@ -43,7 +43,7 @@
    "id": "blades",
    "name": "Blades",
    "author": "bniels48",
-   "version": "3.0",
+   "version": "3.1",
    "description": "Silver blades around a glass panel. The open blade follows the day and colors the whole panel (blue morning, green midday, yellow evening, orange night, purple late night), and the red On Air blade opens when a message goes up. In the spirit of the original Xbox 360 dashboard.",
    "options": {
     "wallpaper": false,
@@ -68,7 +68,7 @@
     },
     {
      "name": "open-night.svg",
-     "sha256": "f5e80effe9b3b2b23a1aa37c87cb74ca94354ba5fdea1b937321be3a72747b2f"
+     "sha256": "5042db3a6c796e8330b53c4c00d9cffd9faa4f3df3d51b3db1d88a43bc6bbddf"
     },
     {
      "name": "open-onair.svg",
@@ -92,7 +92,7 @@
     },
     {
      "name": "preview.png",
-     "sha256": "35a4a788ce1a1fd6edfa3ca9517e2806931b0086c146e1ca49f1c0b23bb1e29f"
+     "sha256": "b2e86973bca788e60e742a4892117d5a1de40c82e749736b32c5fb1d15b4a792"
     },
     {
      "name": "sweep.svg",
@@ -100,11 +100,11 @@
     },
     {
      "name": "theme.css",
-     "sha256": "db29b7252b52265273d43d15f30ac614d5cfad43780dcf812303a1cffefc27bb"
+     "sha256": "ff800fda8d80179de5f2149dcd0639d94a69116ef40b6d0f873dd21b9a207a20"
     },
     {
      "name": "theme.json",
-     "sha256": "78ffb4f9994e1f5ee1686ad25e4353a13c83b880ba03307d47820d8b090d1045"
+     "sha256": "fb8ecd492537b192490e66e274176fa39ca046e840a1ebbdbcc1fdd1335d9c22"
     }
    ]
   },

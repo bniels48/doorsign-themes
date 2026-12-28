@@ -6,13 +6,13 @@
 body { font-family: "T-open-sans", sans-serif; }
 :root { --red: #d42a12; --red-dim: #741203; --idle: #7c8a86; --chrome: linear-gradient(#fff, #eef3f4 38%, #d3dcde 50%, #e3eaeb 52%, #fbfdfd); }
 #wx, #wx[class] { padding-top: 1.1vh; padding-bottom: 1.2vh; gap: .8vh; color: #1e1c18; overflow: hidden; background: var(--open) 0 0 / 100% 100%;
-  --aur-r: #a81c08; --aur-y: #7a5200; --aur-g: #235f08; --pop: #17527f; --up: #235f08; --down: #9a4300; --ic-ink: #4a5257; --ic-gust: #2a78ad; --ic-snow: #4a8ccb; --ic-hot: #d4361a; --ic-edge: #72858c; }
+  --aur-r: #8c1204; --aur-y: #644200; --aur-g: #1b5206; --pop: color-mix(in srgb, var(--b3) 50%, #000); --up: #1b5206; --down: #7c3000; --ic-ink: #4a5257; --ic-gust: #2a78ad; --ic-snow: #4a8ccb; --ic-hot: #d4361a; --ic-edge: #72858c; }
 /* Six blades: morning, midday, evening, night, late night, on air. The open one gives the panel its color, the closed ones are
    silver. There is one picture per open blade; when it changes, a loose blade sweeps across (once) and the panel follows. */
 body.tod-morning #wx { --open: url("open-morning.svg"); --b1: #a9dcfb; --b2: #3e9fdd; --b3: #1a6dae; --go: go-morning; --in: in-morning; padding-left: 7.83vw; padding-right: 21.5vw; }
 #wx { --open: url("open-midday.svg"); --b1: #cfeb7c; --b2: #77b01a; --b3: #437c06; --go: go-midday; --in: in-midday; padding-left: 11.5vw; padding-right: 17.83vw; }
 body.tod-evening #wx { --open: url("open-evening.svg"); --b1: #ffe981; --b2: #deb010; --b3: #a37600; --go: go-evening; --in: in-evening; padding-left: 15.17vw; padding-right: 14.17vw; }
-body.tod-night #wx { --open: url("open-night.svg"); --b1: #ffcb74; --b2: #ec8a20; --b3: #b04f06; --go: go-night; --in: in-night; padding-left: 18.83vw; padding-right: 10.5vw; }
+body.tod-night #wx { --open: url("open-night.svg"); --b1: #ffd262; --b2: #e8861f; --b3: #a34608; --go: go-night; --in: in-night; padding-left: 18.83vw; padding-right: 10.5vw; }
 body.tod-late #wx { --open: url("open-late.svg"); --b1: #d3aef7; --b2: #8c48d2; --b3: #52189a; --go: go-late; --in: in-late; padding-left: 22.5vw; padding-right: 6.83vw; }
 body.live #wx { --open: url("open-onair.svg"); --b1: #ff9f8b; --b2: #d93f29; --b3: #8f1406; --go: go-onair; --in: in-onair; padding-left: 26.17vw; padding-right: 3.17vw; }
 @keyframes go-morning { from { transform: translateX(88vw); opacity: 1; } 85% { opacity: 1; } to { transform: translateX(-5.0vw); opacity: 0; } } @keyframes in-morning { from { transform: translateX(13vw); opacity: .15; } }
@@ -21,22 +21,25 @@ body.live #wx { --open: url("open-onair.svg"); --b1: #ff9f8b; --b2: #d93f29; --b
 @keyframes go-night { from { transform: translateX(88vw); opacity: 1; } 85% { opacity: 1; } to { transform: translateX(6.0vw); opacity: 0; } } @keyframes in-night { from { transform: translateX(13vw); opacity: .15; } }
 @keyframes go-late { from { transform: translateX(88vw); opacity: 1; } 85% { opacity: 1; } to { transform: translateX(9.7vw); opacity: 0; } } @keyframes in-late { from { transform: translateX(13vw); opacity: .15; } }
 @keyframes go-onair { from { transform: translateX(88vw); opacity: 1; } 85% { opacity: 1; } to { transform: translateX(13.3vw); opacity: 0; } } @keyframes in-onair { from { transform: translateX(13vw); opacity: .15; } }
+body.live #wx, body.tod-late #wx { --aur-r: #6e0800; --aur-y: #4a3000; --aur-g: #113e04; --up: #113e04; --down: #5a2000; }
 #wx #wxBg { left: 0; width: 15vw; height: 100% !important; background: url("sweep.svg") 0 0 / 100% 100%; z-index: 2; animation: var(--go) .6s cubic-bezier(.35,.1,.3,1) both; }
 #wx > *:not(#wxBg) { animation: var(--in) .55s cubic-bezier(.3,.9,.3,1); }
 #wxTop { color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.7); margin-bottom: .5vh; flex-direction: column; align-items: stretch; gap: 0; padding: 0; line-height: 1.15; } #wxPlace { line-height: 1.36; margin: -.3vh 0 -.5vh; font-weight: 400; font-size: 3.7vh; letter-spacing: -.02em; } #wxTime { font-size: 1.9vh; }
-/* chrome-framed glass */
-#wxHead, #wxSum, .skycard, #wxHours, #wxDays { border-radius: 1.5vh; border: .28vh solid; border-color: #fff #c3ced1 #8d9b9f #e6ecee; background: linear-gradient(rgba(255,255,255,.72), rgba(255,255,255,.42) 47%, rgba(255,255,255,.26) 48%, rgba(255,255,255,.52)); box-shadow: 0 0 0 1px rgba(60,60,66,.75), 0 .4vh .9vh rgba(30,20,10,.38), inset 0 0 .7vh rgba(255,255,255,.75); }
+/* clear glass: mostly see-through, a tinted rim, a light catching the top edge */
+#wxHead, #wxSum, .skycard, #wxHours, #wxDays { border-radius: 1.3vh; border: .22vh solid; border-color: color-mix(in srgb, var(--b3) 62%, transparent);
+  background: linear-gradient(rgba(255,255,255,.34), rgba(255,255,255,.10) 34%, rgba(255,255,255,0) 35%, rgba(255,255,255,.12)), color-mix(in srgb, var(--b1) 34%, transparent);
+  box-shadow: inset 0 0 0 .13vh rgba(255,255,255,.55), inset 0 .5vh 1vh rgba(255,255,255,.22), 0 .15vh 0 rgba(255,255,255,.35); }
 #wxHead { padding: .5vh 2.4vw .6vh; gap: .2vh; }
-#wxCond { color: #fff; font-weight: 700; font-size: 2.9vh; background: linear-gradient(rgba(255,255,255,.72), rgba(255,255,255,.16) 49%, rgba(0,0,0,.10) 50%, rgba(255,255,255,.12)), linear-gradient(var(--b1), var(--b2) 45%, var(--b3)); margin: -.5vh -2.4vw .3vh; border-bottom: .25vh solid #fff; border-radius: 1.2vh 1.2vh 0 0; text-shadow: 0 1px 3px rgba(0,0,0,.65); padding: .2vh 1vw; }
-#wxHero { gap: 1vw; } #wxIcon { width: 7.8vh; height: 7.8vh; filter: drop-shadow(0 .3vh .3vh rgba(20,40,44,.35)); } #wxTemp { font-weight: 300; font-size: 8.4vh; text-shadow: 0 2px 0 #fff; } #wxTemp .u { display: none; } #wxFeels { border-left-color: #a9b7ba; padding-left: 1.8vw; font-size: 2.5vh; } #wxFeels .sm { margin-left: .5em; } #wxHL { font-size: 3.1vh; gap: 6vw; } #wxHL b { font-weight: 600; font-size: 1.9vh; }
+#wxCond { font-weight: 600; font-size: 2.9vh; background: linear-gradient(rgba(255,255,255,.22), rgba(255,255,255,0) 50%), color-mix(in srgb, var(--b3) 34%, transparent); margin: -.37vh -2.2vw .3vh; border-radius: 1vh 1vh 0 0; padding: .2vh 1vw; text-shadow: 0 1px 0 rgba(255,255,255,.35); }
+#wxHero { gap: 1vw; } #wxIcon { width: 7.8vh; height: 7.8vh; filter: drop-shadow(0 .3vh .3vh rgba(20,40,44,.35)); } #wxTemp { font-weight: 300; font-size: 8.4vh; text-shadow: 0 1px 0 rgba(255,255,255,.5); } #wxTemp .u { display: none; } #wxFeels { border-left-color: color-mix(in srgb, var(--b3) 45%, transparent); padding-left: 1.8vw; font-size: 2.5vh; } #wxFeels .sm { margin-left: .5em; } #wxHL { font-size: 3.1vh; gap: 6vw; } #wxHL b { font-weight: 600; font-size: 1.9vh; }
 #wxSum { padding: .6vh 2.4vw .8vh; } #wxSumText { font-size: 2.5vh; font-weight: 600; }
 .gear { background: linear-gradient(rgba(255,255,255,.6), rgba(255,255,255,.1) 49%, rgba(0,0,0,.18) 50%, rgba(255,255,255,.12)), #5c6b70; border: 1px solid #fff; box-shadow: 0 0 0 1px #55646a, 0 2px 3px rgba(0,0,0,.35); color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.7); border-radius: 3vh; padding: .1vh 1.8vw .1vh 1.2vw; } .gear span { text-transform: none; letter-spacing: 0; font-size: 1.6vh; font-weight: 700; } .gear svg { width: 2.8vh; height: 2.8vh; } #wxGear { gap: .5vh 1vw; }
 #wxSky { gap: .8vh 1.4vw; } .skycard { padding: .4vh 1.6vw; gap: 1.5vw; } .skycard svg { width: 4.2vh; height: 4.2vh; } .skycard .sk { text-transform: none; letter-spacing: 0; font-weight: 600; opacity: .8; font-size: 1.6vh; } .skycard .sv { font-weight: 700; } .skycard .ss { font-size: 1.5vh; } #wxAur .sv { font-size: 3vh; }
 /* one strip of smoked glass */
-.skycard.suncard { padding: .4vh 2vw; color: #fff; text-shadow: 0 1px 2px #000; background: linear-gradient(#8c9a9f, #4d5b60 48%, #212b2f 49%, #3d4a4f); box-shadow: 0 0 0 1px #3c484c, 0 .4vh .9vh rgba(20,40,44,.45), inset 0 .15vh 0 rgba(255,255,255,.7); } .suncard .sk { font-size: 1.5vh; } .suncard .sv { font-size: 2vh; }
+.skycard.suncard { padding: .4vh 2vw; color: #fff; text-shadow: 0 1px 2px #000; border-color: rgba(30,32,38,.75); background: linear-gradient(rgba(160,164,172,.72), rgba(74,77,86,.78) 46%, rgba(40,42,50,.8) 47%, rgba(66,69,78,.76)); box-shadow: inset 0 0 0 .13vh rgba(255,255,255,.4), 0 .15vh 0 rgba(255,255,255,.35); } .suncard .sk { font-size: 1.5vh; } .suncard .sv { font-size: 2vh; }
 #wxHours, #wxDays { padding: .4vh .2vw; } .hr .hn { font-size: 1.5vh; text-transform: none; letter-spacing: 0; } .hr .ht, .day .dh { font-weight: 700; } .hr .ht { font-size: 2vh; } .day .dh { font-size: 2.1vh; } .day .dl { font-size: 1.9vh; } .day .dn { font-weight: 700; font-size: 1.9vh; }
-.hr:first-child, .day:first-child { border-radius: 1vh; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.85); --pop: #fff; --ic-edge: rgba(0,0,0,.25); background: linear-gradient(rgba(255,255,255,.42), rgba(255,255,255,.08) 48%, rgba(0,0,0,.08) 49%, rgba(255,255,255,.14)), linear-gradient(var(--b2), var(--b2) 50%, var(--b3)); box-shadow: inset 0 0 0 1px rgba(255,255,255,.75), 0 1px 3px rgba(0,0,0,.4); }
-.hr:first-child .hn, .day:first-child .dl, .day:first-child .dn i { opacity: 1; }
+.hr:first-child, .day:first-child { border-radius: .9vh; background: linear-gradient(rgba(255,255,255,.42), rgba(255,255,255,.08) 48%, rgba(255,255,255,0) 49%, rgba(255,255,255,.2)), color-mix(in srgb, var(--b3) 30%, transparent); box-shadow: inset 0 0 0 .13vh rgba(255,255,255,.6), 0 0 0 1px color-mix(in srgb, var(--b3) 55%, transparent); }
+.hr .hn, .day .dn i, .day .dl { opacity: .82; } .hr .hp, .day .dp { font-weight: 600; } .hr .hp.lo, .day .dp.lo { opacity: .8; }
 #stage { background: radial-gradient(ellipse 90% 60% at 50% 40%, #fff, #c4cecc); } #idle { color: #3e7a10; } #bigmsg { color: #b32410; font-weight: 700; text-transform: none; letter-spacing: -.02em; }
 
 /* the red frame around the weather: red glass with a chrome rim */
