@@ -62,7 +62,7 @@ The sign already knows this repository: open `http://doorsign.local/themes`, tap
 
    `id` is the folder name. `wallpaper` keeps the animated weather background running. `icons` is `flat`, `glossy` or `line`.
 
-3. Run `python3 tools/build_index.py`, commit and push. Run it again after every change, or the sign will refuse the files because they no longer match the index. GitHub can take about five minutes to serve an update.
+3. Run `python3 tools/build_index.py`, commit and push. Run it again after every change, or the sign will refuse the files because they no longer match the index.
 
 ### What a theme can change
 
