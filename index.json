@@ -43,36 +43,36 @@
    "id": "blades",
    "name": "Blades",
    "author": "bniels48",
-   "version": "2.2",
-   "description": "Glossy glass blades on a chrome panel. The open blade follows the day (blue morning, green midday, yellow evening, orange night, purple late night), and the red On Air blade slides across when a message goes up. In the spirit of the original Xbox 360 dashboard.",
+   "version": "3.0",
+   "description": "Silver blades around a glass panel. The open blade follows the day and colors the whole panel (blue morning, green midday, yellow evening, orange night, purple late night), and the red On Air blade opens when a message goes up. In the spirit of the original Xbox 360 dashboard.",
    "options": {
     "wallpaper": false,
     "icons": "glossy"
    },
    "files": [
     {
-     "name": "b1-morning.svg",
-     "sha256": "01c30ba64b0dcb074853fb5d5b6b6599f845468e5bd570b3e9642911f75577cb"
+     "name": "open-evening.svg",
+     "sha256": "f5f1e44ebff95ebd665941eea13ee020d107df3df95fba284be3b98ee3908c0e"
     },
     {
-     "name": "b2-midday.svg",
-     "sha256": "c1af72f3e499333b87ced89fbca5a8a1f4a43c43e6e281f0b178942f6d0f7efa"
+     "name": "open-late.svg",
+     "sha256": "c405ac1b9121ad56eb137d963044ca0a146be01678ed8976e585c57346289274"
     },
     {
-     "name": "b3-evening.svg",
-     "sha256": "620b3f1f02875d4ee35e874c3671f0b5dd387a0e4fcb2ee83fe0933100f07240"
+     "name": "open-midday.svg",
+     "sha256": "8a328be19b5115275b326c79bb402235c69120ef46e9a62dbdb0eeecb9e23363"
     },
     {
-     "name": "b4-night.svg",
-     "sha256": "68640a270355e981a668273f6cc803ebac44c3bcd828df0ec26fa35d1458018e"
+     "name": "open-morning.svg",
+     "sha256": "58e27c2558c74ea8b934e3e8ca28a545d3f993ac90499e6bf0f5805573f37a1e"
     },
     {
-     "name": "b5-late.svg",
-     "sha256": "2eb58a432ad151a58b5050648d564a0f71aee6667a57dfd17d130079a9b8b3d8"
+     "name": "open-night.svg",
+     "sha256": "f5e80effe9b3b2b23a1aa37c87cb74ca94354ba5fdea1b937321be3a72747b2f"
     },
     {
-     "name": "b6-onair.svg",
-     "sha256": "d02d03ed4fa93d03df59aea2f4a609268bc19b7fbfeeecd58648c48d9ff21e89"
+     "name": "open-onair.svg",
+     "sha256": "ed033ecee6003f521d5ddf291e828af1503a27f122a36900f6d46850ac31ac70"
     },
     {
      "name": "open-sans-300.woff2",
@@ -91,20 +91,20 @@
      "sha256": "edee178e64a7374e3e2e4d4a35a21b4d598dffa038b5ae5ac19e793348f233c7"
     },
     {
-     "name": "panel.svg",
-     "sha256": "e68459a61ec9f9f3a26c7e7e65ef7ff88aedb12a2e8fc3e14611efc5766921a3"
+     "name": "preview.png",
+     "sha256": "35a4a788ce1a1fd6edfa3ca9517e2806931b0086c146e1ca49f1c0b23bb1e29f"
     },
     {
-     "name": "preview.png",
-     "sha256": "ba0a588eb6c034dbe73c022d13b05b97825a047a7b0cd9dfefa45be3b610c0b0"
+     "name": "sweep.svg",
+     "sha256": "5f1ae43b9f0ba768daefbf2d585ea26bd398e08813853a582251d9cd7f44611e"
     },
     {
      "name": "theme.css",
-     "sha256": "94d89ce84dc215ea9924d695817aa8b052a90eb4b106a36293779c8ec6191a7d"
+     "sha256": "db29b7252b52265273d43d15f30ac614d5cfad43780dcf812303a1cffefc27bb"
     },
     {
      "name": "theme.json",
-     "sha256": "5d327d6b3bace3f4974e8980269135d0261773184a37e9e6c0446012f81fa8f0"
+     "sha256": "78ffb4f9994e1f5ee1686ad25e4353a13c83b880ba03307d47820d8b090d1045"
     }
    ]
   },

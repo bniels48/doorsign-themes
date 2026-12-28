@@ -5,26 +5,27 @@
 @font-face { font-family: "T-open-sans"; font-weight: 700; src: url("open-sans-700.woff2") format("woff2"); }
 body { font-family: "T-open-sans", sans-serif; }
 :root { --red: #d42a12; --red-dim: #741203; --idle: #7c8a86; --chrome: linear-gradient(#fff, #eef3f4 38%, #d3dcde 50%, #e3eaeb 52%, #fbfdfd); }
-#wx, #wx[class] { padding: 1.3vh 20.67vw 1.3vh 9.67vw; gap: .8vh; color: #20282a; overflow: hidden;
-  --aur-r: #b32410; --aur-y: #8a5f00; --aur-g: #2d7a0c; --pop: #1f659e; --up: #2d7a0c; --down: #a85000; --ic-ink: #56666a; --ic-gust: #3b86b8; --ic-snow: #5f9fd8; --ic-hot: #d4461a; --ic-edge: #7d959b;
-  background: url("panel.svg") 0 0 / 100% 100%, radial-gradient(ellipse 62% 27% at 55% 21%, var(--glow), transparent), radial-gradient(ellipse 80% 22% at 60% 103%, var(--glow), transparent), linear-gradient(#f3f6f6, #cfd8da 30%, #aebabd 62%, #dfe6e7 63%, #b3bfc2); }
-/* Six blades in a row: morning, midday, evening, night, late night, on air. A blade sits at the left edge once its time has come and
-   waits at the right edge until then (--far). Moving to the next one slides a blade across. */
-#wx { --far: 74vw; --p2: 0vw; --p3: var(--far); --p4: var(--far); --p5: var(--far); --p6: var(--far); --b1: #c5ea62; --b2: #6fae14; --b3: #3f7a00; --glow: rgba(170,226,70,.8); }
-body.tod-morning #wx { --p2: var(--far); --b1: #9bdcff; --b2: #2c8ccb; --b3: #0c5288; --glow: rgba(90,190,245,.75); padding-left: 5.83vw; padding-right: 24.5vw; }
-body.tod-evening #wx { --p3: 0vw; --b1: #fff0a0; --b2: #e3b20a; --b3: #966a00; --glow: rgba(255,222,70,.85); padding-left: 13.5vw; padding-right: 16.83vw; }
-body.tod-night #wx { --p3: 0vw; --p4: 0vw; --b1: #ffcb8a; --b2: #ec8113; --b3: #9c4600; --glow: rgba(255,160,60,.8); padding-left: 17.33vw; padding-right: 13vw; }
-body.tod-late #wx { --p3: 0vw; --p4: 0vw; --p5: 0vw; --b1: #e0c0ff; --b2: #8c3ad4; --b3: #4a1088; --glow: rgba(176,104,245,.7); padding-left: 21.17vw; padding-right: 9.17vw; }
-body.live #wx { --p2: 0vw; --p3: 0vw; --p4: 0vw; --p5: 0vw; --p6: 0vw; --b1: #ffb19e; --b2: #dc3a20; --b3: #8a0e02; --glow: rgba(255,96,60,.7); padding-left: 26.83vw; padding-right: 3.5vw; }
-#wx::before { content: ""; position: absolute !important; z-index: 0; inset: 0; background-repeat: no-repeat; transition: background-position .6s cubic-bezier(.3,.9,.3,1);
-  background-image: url("b1-morning.svg"), url("b2-midday.svg"), url("b3-evening.svg"), url("b4-night.svg"), url("b5-late.svg"), url("b6-onair.svg");
-  background-size: 11vw 100%, 9.833vw 100%, 9.833vw 100%, 9.833vw 100%, 9.833vw 100%, 11.667vw 100%;
-  background-position: -3vw 0, calc(2vw + var(--p2)) 0, calc(5.833vw + var(--p3)) 0, calc(9.667vw + var(--p4)) 0, calc(13.5vw + var(--p5)) 0, calc(17.333vw + var(--p6)) 0; }
-@keyframes blade-in { from { transform: translateX(14vw); opacity: .2; } }
-body.live #wx > *:not(#wxBg) { animation: blade-in .5s cubic-bezier(.3,.9,.3,1); }
-#wxTop { text-shadow: 0 1px 0 #fff; flex-direction: column; align-items: stretch; gap: 0; padding: 0; line-height: 1.15; } #wxPlace { line-height: 1.36; margin: -.3vh 0 -.5vh; font-weight: 300; font-size: 4vh; letter-spacing: -.02em; } #wxTime { color: #4a5a5e; font-size: 2vh; }
+#wx, #wx[class] { padding-top: 1.1vh; padding-bottom: 1.2vh; gap: .8vh; color: #1e1c18; overflow: hidden; background: var(--open) 0 0 / 100% 100%;
+  --aur-r: #a81c08; --aur-y: #7a5200; --aur-g: #235f08; --pop: #17527f; --up: #235f08; --down: #9a4300; --ic-ink: #4a5257; --ic-gust: #2a78ad; --ic-snow: #4a8ccb; --ic-hot: #d4361a; --ic-edge: #72858c; }
+/* Six blades: morning, midday, evening, night, late night, on air. The open one gives the panel its color, the closed ones are
+   silver. There is one picture per open blade; when it changes, a loose blade sweeps across (once) and the panel follows. */
+body.tod-morning #wx { --open: url("open-morning.svg"); --b1: #a9dcfb; --b2: #3e9fdd; --b3: #1a6dae; --go: go-morning; --in: in-morning; padding-left: 7.83vw; padding-right: 21.5vw; }
+#wx { --open: url("open-midday.svg"); --b1: #cfeb7c; --b2: #77b01a; --b3: #437c06; --go: go-midday; --in: in-midday; padding-left: 11.5vw; padding-right: 17.83vw; }
+body.tod-evening #wx { --open: url("open-evening.svg"); --b1: #ffe981; --b2: #deb010; --b3: #a37600; --go: go-evening; --in: in-evening; padding-left: 15.17vw; padding-right: 14.17vw; }
+body.tod-night #wx { --open: url("open-night.svg"); --b1: #ffcb74; --b2: #ec8a20; --b3: #b04f06; --go: go-night; --in: in-night; padding-left: 18.83vw; padding-right: 10.5vw; }
+body.tod-late #wx { --open: url("open-late.svg"); --b1: #d3aef7; --b2: #8c48d2; --b3: #52189a; --go: go-late; --in: in-late; padding-left: 22.5vw; padding-right: 6.83vw; }
+body.live #wx { --open: url("open-onair.svg"); --b1: #ff9f8b; --b2: #d93f29; --b3: #8f1406; --go: go-onair; --in: in-onair; padding-left: 26.17vw; padding-right: 3.17vw; }
+@keyframes go-morning { from { transform: translateX(88vw); opacity: 1; } 85% { opacity: 1; } to { transform: translateX(-5.0vw); opacity: 0; } } @keyframes in-morning { from { transform: translateX(13vw); opacity: .15; } }
+@keyframes go-midday { from { transform: translateX(88vw); opacity: 1; } 85% { opacity: 1; } to { transform: translateX(-1.3vw); opacity: 0; } } @keyframes in-midday { from { transform: translateX(13vw); opacity: .15; } }
+@keyframes go-evening { from { transform: translateX(88vw); opacity: 1; } 85% { opacity: 1; } to { transform: translateX(2.3vw); opacity: 0; } } @keyframes in-evening { from { transform: translateX(13vw); opacity: .15; } }
+@keyframes go-night { from { transform: translateX(88vw); opacity: 1; } 85% { opacity: 1; } to { transform: translateX(6.0vw); opacity: 0; } } @keyframes in-night { from { transform: translateX(13vw); opacity: .15; } }
+@keyframes go-late { from { transform: translateX(88vw); opacity: 1; } 85% { opacity: 1; } to { transform: translateX(9.7vw); opacity: 0; } } @keyframes in-late { from { transform: translateX(13vw); opacity: .15; } }
+@keyframes go-onair { from { transform: translateX(88vw); opacity: 1; } 85% { opacity: 1; } to { transform: translateX(13.3vw); opacity: 0; } } @keyframes in-onair { from { transform: translateX(13vw); opacity: .15; } }
+#wx #wxBg { left: 0; width: 15vw; height: 100% !important; background: url("sweep.svg") 0 0 / 100% 100%; z-index: 2; animation: var(--go) .6s cubic-bezier(.35,.1,.3,1) both; }
+#wx > *:not(#wxBg) { animation: var(--in) .55s cubic-bezier(.3,.9,.3,1); }
+#wxTop { color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.7); margin-bottom: .5vh; flex-direction: column; align-items: stretch; gap: 0; padding: 0; line-height: 1.15; } #wxPlace { line-height: 1.36; margin: -.3vh 0 -.5vh; font-weight: 400; font-size: 3.7vh; letter-spacing: -.02em; } #wxTime { font-size: 1.9vh; }
 /* chrome-framed glass */
-#wxHead, #wxSum, .skycard, #wxHours, #wxDays { border-radius: 1.5vh; border: .28vh solid; border-color: #fff #c3ced1 #8d9b9f #e6ecee; background: linear-gradient(rgba(255,255,255,.96), rgba(255,255,255,.62) 47%, rgba(205,217,220,.55) 48%, rgba(255,255,255,.8)); box-shadow: 0 0 0 1px #6f7e82, 0 .4vh .9vh rgba(20,40,44,.45), inset 0 0 .8vh rgba(255,255,255,.9); }
+#wxHead, #wxSum, .skycard, #wxHours, #wxDays { border-radius: 1.5vh; border: .28vh solid; border-color: #fff #c3ced1 #8d9b9f #e6ecee; background: linear-gradient(rgba(255,255,255,.72), rgba(255,255,255,.42) 47%, rgba(255,255,255,.26) 48%, rgba(255,255,255,.52)); box-shadow: 0 0 0 1px rgba(60,60,66,.75), 0 .4vh .9vh rgba(30,20,10,.38), inset 0 0 .7vh rgba(255,255,255,.75); }
 #wxHead { padding: .5vh 2.4vw .6vh; gap: .2vh; }
 #wxCond { color: #fff; font-weight: 700; font-size: 2.9vh; background: linear-gradient(rgba(255,255,255,.72), rgba(255,255,255,.16) 49%, rgba(0,0,0,.10) 50%, rgba(255,255,255,.12)), linear-gradient(var(--b1), var(--b2) 45%, var(--b3)); margin: -.5vh -2.4vw .3vh; border-bottom: .25vh solid #fff; border-radius: 1.2vh 1.2vh 0 0; text-shadow: 0 1px 3px rgba(0,0,0,.65); padding: .2vh 1vw; }
 #wxHero { gap: 1vw; } #wxIcon { width: 7.8vh; height: 7.8vh; filter: drop-shadow(0 .3vh .3vh rgba(20,40,44,.35)); } #wxTemp { font-weight: 300; font-size: 8.4vh; text-shadow: 0 2px 0 #fff; } #wxTemp .u { display: none; } #wxFeels { border-left-color: #a9b7ba; padding-left: 1.8vw; font-size: 2.5vh; } #wxFeels .sm { margin-left: .5em; } #wxHL { font-size: 3.1vh; gap: 6vw; } #wxHL b { font-weight: 600; font-size: 1.9vh; }

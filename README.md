@@ -19,7 +19,7 @@ Theme pack for [netbook-onair-sign](https://github.com/bniels48/netbook-onair-si
 </tr></table>
 
 - **Aero Seven** (`aero-seven`): Frosted glass window frames, soft blue light rays and a see-through taskbar. In the spirit of Windows 7.
-- **Blades** (`blades`): Glossy glass blades on a chrome panel. The open blade follows the day (blue morning, green midday, yellow evening, orange night, purple late night), and the red On Air blade slides across when a message goes up. In the spirit of the original Xbox 360 dashboard.
+- **Blades** (`blades`): Silver blades around a glass panel. The open blade follows the day and colors the whole panel (blue morning, green midday, yellow evening, orange night, purple late night), and the red On Air blade opens when a message goes up. In the spirit of the original Xbox 360 dashboard.
 - **Rolling Hills** (`bliss-desktop`): Blue title bars, cream windows and a green button on the taskbar, over a hill on a sunny day. In the spirit of Windows XP.
 - **Glass 27** (`glass-27`): Floating panes of tinted glass with bright edges over a colorful sky. In the spirit of iOS 27.
 - **Tonal** (`material-you`): Soft tonal shapes that take their color from the weather, with bold rounded type. In the spirit of Material Design.
