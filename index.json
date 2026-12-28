@@ -43,7 +43,7 @@
    "id": "blades",
    "name": "Blades",
    "author": "bniels48",
-   "version": "3.1",
+   "version": "3.2",
    "description": "Silver blades around a glass panel. The open blade follows the day and colors the whole panel (blue morning, green midday, yellow evening, orange night, purple late night), and the red On Air blade opens when a message goes up. In the spirit of the original Xbox 360 dashboard.",
    "options": {
     "wallpaper": false,
@@ -52,27 +52,27 @@
    "files": [
     {
      "name": "open-evening.svg",
-     "sha256": "f5f1e44ebff95ebd665941eea13ee020d107df3df95fba284be3b98ee3908c0e"
+     "sha256": "14ff7961aed2522184100ac96b6304929c82520ecc1a1b5dc896fd9c5d8dd18f"
     },
     {
      "name": "open-late.svg",
-     "sha256": "c405ac1b9121ad56eb137d963044ca0a146be01678ed8976e585c57346289274"
+     "sha256": "7b6d0278d5a3286b769001f0a73c4ccafa495d917781b58e467d99631a4e9679"
     },
     {
      "name": "open-midday.svg",
-     "sha256": "8a328be19b5115275b326c79bb402235c69120ef46e9a62dbdb0eeecb9e23363"
+     "sha256": "917106fce798d96f2a934309f85be8a3dba866503bfa59ff59e57af48c09f8ab"
     },
     {
      "name": "open-morning.svg",
-     "sha256": "58e27c2558c74ea8b934e3e8ca28a545d3f993ac90499e6bf0f5805573f37a1e"
+     "sha256": "f261d17a23d598f8ca962b538967fb1577a46fae5da7bca5d540af2c72ca991a"
     },
     {
      "name": "open-night.svg",
-     "sha256": "5042db3a6c796e8330b53c4c00d9cffd9faa4f3df3d51b3db1d88a43bc6bbddf"
+     "sha256": "a552dbac209cace7e5dbf98f3bc4659ef7514c5ffa8401d81148fc110a89e03b"
     },
     {
      "name": "open-onair.svg",
-     "sha256": "ed033ecee6003f521d5ddf291e828af1503a27f122a36900f6d46850ac31ac70"
+     "sha256": "c744d29998d04869cad1b9aed233ab8f7605a0b6da7aab2b415045d5b7503b88"
     },
     {
      "name": "open-sans-300.woff2",
@@ -92,7 +92,7 @@
     },
     {
      "name": "preview.png",
-     "sha256": "b2e86973bca788e60e742a4892117d5a1de40c82e749736b32c5fb1d15b4a792"
+     "sha256": "50b943bf93351e2a44d40af95d4458ccf0862e6910541326d895ba4c128da922"
     },
     {
      "name": "sweep.svg",
@@ -104,7 +104,7 @@
     },
     {
      "name": "theme.json",
-     "sha256": "fb8ecd492537b192490e66e274176fa39ca046e840a1ebbdbcc1fdd1335d9c22"
+     "sha256": "c46fa45ee23e591ed232da025de2026e9ace63595c04d16b4900806cd9a967bd"
     }
    ]
   },
