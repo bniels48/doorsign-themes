@@ -5,19 +5,20 @@
 @font-face { font-family: "T-open-sans"; font-weight: 700; src: url("open-sans-700.woff2") format("woff2"); }
 body { font-family: "T-open-sans", sans-serif; }
 :root { --red: #d42a12; --red-dim: #741203; --idle: #7c8a86; --chrome: linear-gradient(#fff, #eef3f4 38%, #d3dcde 50%, #e3eaeb 52%, #fbfdfd); }
-#wx, #wx[class] { --b1: #c5ea62; --b2: #6fae14; --b3: #3f7a00; --glow: rgba(170,226,70,.8); --left: url("left-green.svg"); padding: 1.3vh 15.9vw 1.3vh 10.6vw; gap: .8vh; color: #20282a; overflow: hidden;
+#wx, #wx[class] { padding: 1.3vh 18.2vw 1.3vh 10.5vw; gap: .8vh; color: #20282a; overflow: hidden;
   --aur-r: #b32410; --aur-y: #8a5f00; --aur-g: #2d7a0c; --pop: #1f659e; --up: #2d7a0c; --down: #a85000; --ic-ink: #56666a; --ic-gust: #3b86b8; --ic-snow: #5f9fd8; --ic-hot: #d4461a; --ic-edge: #7d959b;
   background: url("panel.svg") 0 0 / 100% 100%, radial-gradient(ellipse 62% 27% at 55% 21%, var(--glow), transparent), radial-gradient(ellipse 80% 22% at 60% 103%, var(--glow), transparent), linear-gradient(#f3f6f6, #cfd8da 30%, #aebabd 62%, #dfe6e7 63%, #b3bfc2); }
-#wx.t-cloud, #wx.t-rain, #wx.t-sleet, #wx.t-snow, #wx.t-fog { --b1: #9bdcff; --b2: #2c8ccb; --b3: #0c5288; --glow: rgba(90,190,245,.75); --left: url("left-blue.svg"); }
-#wx.t-dawn, #wx.t-dusk { --b1: #ffd978; --b2: #ea9516; --b3: #a05400; --glow: rgba(255,186,70,.8); --left: url("left-amber.svg"); }
-#wx.t-clear-night, #wx.t-storm { --b1: #c9bfff; --b2: #7060c4; --b3: #392b86; --glow: rgba(150,132,240,.75); --left: url("left-violet.svg"); }
-/* the blades: two that stay put, two that travel. #wxBg is the wallpaper canvas, which this theme doesn't use, so it carries them */
-#wx::before, #wx::after { content: ""; position: absolute !important; z-index: 0; top: 0; bottom: 0; }
-#wx::before { left: 0; width: 12vw; background: var(--left) 0 0 / 100% 100%; }
-#wx::after { right: 0; width: 6.67vw; background: url("right.svg") 0 0 / 100% 100%; }
-#wx #wxBg { left: auto; right: 1vw; width: 14.33vw; height: 100% !important; background: url("travel.svg") 0 0 / 100% 100%; transition: transform .6s cubic-bezier(.3,.9,.3,1); }
-body.live #wx #wxBg { transform: translateX(-78vw); }
-body.live #wx { padding-left: 20vw; padding-right: 6.4vw; --glow: rgba(255,96,60,.7); --b1: #ffb19e; --b2: #dc3a20; --b3: #8a0e02; }
+/* Five blades in a row: morning, midday, evening, night, on air. A blade sits at the left edge once its time has come and
+   waits at the right edge until then (--far). Moving to the next one slides a blade across. */
+#wx { --far: 75.667vw; --p2: 0vw; --p3: var(--far); --p4: var(--far); --p5: var(--far); --b1: #c5ea62; --b2: #6fae14; --b3: #3f7a00; --glow: rgba(170,226,70,.8); }
+body.tod-morning #wx { --p2: var(--far); --b1: #9bdcff; --b2: #2c8ccb; --b3: #0c5288; --glow: rgba(90,190,245,.75); padding-left: 6.2vw; padding-right: 22.5vw; }
+body.tod-evening #wx { --p3: 0vw; --b1: #fff0a0; --b2: #e3b20a; --b3: #966a00; --glow: rgba(255,222,70,.85); padding-left: 14.9vw; padding-right: 13.8vw; }
+body.tod-night #wx { --p3: 0vw; --p4: 0vw; --b1: #ffcb8a; --b2: #ec8113; --b3: #9c4600; --glow: rgba(255,160,60,.8); padding-left: 19.2vw; padding-right: 9.5vw; }
+body.live #wx { --p2: 0vw; --p3: 0vw; --p4: 0vw; --p5: 0vw; --b1: #ffb19e; --b2: #dc3a20; --b3: #8a0e02; --glow: rgba(255,96,60,.7); padding-left: 25.2vw; padding-right: 3.5vw; }
+#wx::before { content: ""; position: absolute !important; z-index: 0; inset: 0; background-repeat: no-repeat; transition: background-position .6s cubic-bezier(.3,.9,.3,1);
+  background-image: url("b1-morning.svg"), url("b2-midday.svg"), url("b3-evening.svg"), url("b4-night.svg"), url("b5-onair.svg");
+  background-size: 11.333vw 100%, 10.333vw 100%, 10.333vw 100%, 10.333vw 100%, 12vw 100%;
+  background-position: -3vw 0, calc(2.333vw + var(--p2)) 0, calc(6.667vw + var(--p3)) 0, calc(11vw + var(--p4)) 0, calc(15.333vw + var(--p5)) 0; }
 @keyframes blade-in { from { transform: translateX(14vw); opacity: .2; } }
 body.live #wx > *:not(#wxBg) { animation: blade-in .5s cubic-bezier(.3,.9,.3,1); }
 #wxTop { text-shadow: 0 1px 0 #fff; flex-direction: column; align-items: stretch; gap: 0; padding: 0; line-height: 1.15; } #wxPlace { line-height: 1.36; margin: -.3vh 0 -.5vh; font-weight: 300; font-size: 4vh; letter-spacing: -.02em; } #wxTime { color: #4a5a5e; font-size: 2vh; }

@@ -43,28 +43,32 @@
    "id": "blades",
    "name": "Blades",
    "author": "bniels48",
-   "version": "2.0",
-   "description": "Glossy glass blades on a chrome panel. The open blade takes its color from the weather, and when a message goes up the On Air blade slides across to take its place. In the spirit of the original Xbox 360 dashboard.",
+   "version": "2.1",
+   "description": "Glossy glass blades on a chrome panel. The open blade follows the day (blue morning, green midday, yellow evening, orange night), and the red On Air blade slides across when a message goes up. In the spirit of the original Xbox 360 dashboard.",
    "options": {
     "wallpaper": false,
     "icons": "glossy"
    },
    "files": [
     {
-     "name": "left-amber.svg",
-     "sha256": "f88e38d2f2ca4e7b4f0afa2edcc8c7bac2f80eec3f3058daeb8960e150ef0cbf"
+     "name": "b1-morning.svg",
+     "sha256": "401aa3fbd98a11ff7ea209b1571136f243fc5b5541661de624009406cc618e41"
     },
     {
-     "name": "left-blue.svg",
-     "sha256": "200cd3bd4d533dba82d3223c04ac9c71547bd1b650c8c06295c0698d8d4775be"
+     "name": "b2-midday.svg",
+     "sha256": "4d4155034c6c91d5deb57d2f7eb2f4360f380076656fda82bb4c38d2918dc4c6"
     },
     {
-     "name": "left-green.svg",
-     "sha256": "6df3bc5a706748ecaa10a7c813c449b2a7a382f8810a1de96f28f7acd7820b6a"
+     "name": "b3-evening.svg",
+     "sha256": "653c11b1971db1318b01b84c458d3ac4da3a0c67fe09ec0d97042359ca6cf398"
     },
     {
-     "name": "left-violet.svg",
-     "sha256": "637a6ac31c1f518b08131b2605bf4d350ceed804db13cea0596eb61b14fd0339"
+     "name": "b4-night.svg",
+     "sha256": "7d5f4c7e183e627568546fa296434f6ad892cd26ed82d50fec12bcbfa409f1c0"
+    },
+    {
+     "name": "b5-onair.svg",
+     "sha256": "4491ce5f891cdb3b712cf6df18387f6cf7b0392eca2ebc325904b935affdaddf"
     },
     {
      "name": "open-sans-300.woff2",
@@ -88,23 +92,15 @@
     },
     {
      "name": "preview.png",
-     "sha256": "2dcd9ddfcf9cb6299dfc420f4167a8ba5e73b576a93608cfec1bcbe428b923f6"
-    },
-    {
-     "name": "right.svg",
-     "sha256": "dea59ee30fa6e2725a5386d68c306c2c83e2483a960d783100253dae23caaa49"
+     "sha256": "00d98d9502f07e6b57f08ab7dff55d6fa202c0e66568bebb0943e8060eb695ec"
     },
     {
      "name": "theme.css",
-     "sha256": "99dfc8ec6d8987d61bb6418903219d2ed31bd47ceae75323b499967587b8e8b6"
+     "sha256": "8b89b1e3e08e1b306cbac1a8b847d18c450f044915e2136153172879e238dbad"
     },
     {
      "name": "theme.json",
-     "sha256": "3b3b22fdaf39d5ac64b704aa322dc945ca91126d3e7fc49a26acb4e586422201"
-    },
-    {
-     "name": "travel.svg",
-     "sha256": "8656ff95b7e935e9d9103aad6e5943d9be6aba2e2d2d973d766616d6df842d63"
+     "sha256": "7217a0ec5ff5988023b1355699ef1ebefdcb5e05a2a65d96dda53e95eff5f24c"
     }
    ]
   },

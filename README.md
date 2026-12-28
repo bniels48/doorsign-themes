@@ -19,7 +19,7 @@ Theme pack for [netbook-onair-sign](https://github.com/bniels48/netbook-onair-si
 </tr></table>
 
 - **Aero Seven** (`aero-seven`): Frosted glass window frames, soft blue light rays and a see-through taskbar. In the spirit of Windows 7.
-- **Blades** (`blades`): Glossy glass blades on a chrome panel. The open blade takes its color from the weather, and when a message goes up the On Air blade slides across to take its place. In the spirit of the original Xbox 360 dashboard.
+- **Blades** (`blades`): Glossy glass blades on a chrome panel. The open blade follows the day (blue morning, green midday, yellow evening, orange night), and the red On Air blade slides across when a message goes up. In the spirit of the original Xbox 360 dashboard.
 - **Rolling Hills** (`bliss-desktop`): Blue title bars, cream windows and a green button on the taskbar, over a hill on a sunny day. In the spirit of Windows XP.
 - **Glass 27** (`glass-27`): Floating panes of tinted glass with bright edges over a colorful sky. In the spirit of iOS 27.
 - **Tonal** (`material-you`): Soft tonal shapes that take their color from the weather, with bold rounded type. In the spirit of Material Design.
@@ -71,6 +71,7 @@ The sign already knows this repository: open `http://doorsign.local/themes`, tap
 | Selector | What it is |
 |---|---|
 | `#wx` | The whole weather screen, a flex column (use `order` to move blocks). Also has a class for the weather: `t-clear-day`, `t-clear-night`, `t-cloud`, `t-rain`, `t-snow`, `t-sleet`, `t-storm`, `t-fog`, `t-dawn`, `t-dusk` |
+| `body.tod-morning`, `.tod-midday`, `.tod-evening`, `.tod-night` | The time of day: from 5 AM, 11 AM, 5 PM and 9 PM |
 | `#wxTop` | Place and clock (`#wxPlace`, `#wxTime`) |
 | `#wxHead` | Current conditions: `#wxCond`, `#wxIcon`, `#wxTemp`, `#wxFeels` (feels like, wind, pressure), `#wxHL` (high and low) |
 | `#wxSum` | Summary text and `.gear` chips |
